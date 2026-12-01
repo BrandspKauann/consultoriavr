@@ -555,6 +555,32 @@ function operatorText(text) {
   return escapeHtml(text).replace(/(rede credenciada|alimentação e refeição|RH e financeiro|condições comerciais|produto contratado|primeiro acesso|carga mensal|segunda via|permissões|elegibilidade|conciliação|política de benefícios|carteiras|prestação de contas|implantação|supermercados|Ticket Flex|Ticket Alimentação|Ticket Restaurante|SuperApp|Multibenefícios Elo)/giu, '<strong>$1</strong>');
 }
 
+function renderComparisonMatrix(rows) {
+  return `<section class="operator-matrix operator-section" id="matriz-rh" aria-labelledby="operator-matrix-title">
+        <div class="operator-section-heading">
+          <h2 id="operator-matrix-title">Matriz de comparação de cartões para RH</h2>
+          <p>Use os mesmos locais, tarefas e situações para avaliar Ticket, VR, Flash, Caju e Pluxee. Na planilha, registre o produto exato de cada proposta e as evidências reunidas na demonstração.</p>
+        </div>
+        <dl class="operator-matrix__criteria">
+          ${rows.map(({ criterion, evidence }) => `<div><dt>${escapeHtml(criterion)}</dt><dd>${escapeHtml(evidence)}</dd></div>`).join('\n          ')}
+        </dl>
+        <div class="operator-matrix__actions">
+          <a class="operator-page__button" href="/assets/matriz-cartoes-rh.csv" download>Baixar matriz editável (CSV)</a>
+          <a href="/conteudo/comparativo-vr-flash-caju-pluxee/">Ler o comparativo de VR, Flash, Caju e Pluxee</a>
+        </div>
+      </section>`;
+}
+
+function renderComparisonWorksheet(rows) {
+  const header = ['Critério', 'O que verificar', 'Ticket', 'VR', 'Flash', 'Caju', 'Pluxee'];
+  const criteria = rows.map(({ criterion, evidence }) => [criterion, evidence, '', '', '', '', '']);
+  const products = ['Produto e data da proposta', 'Anote a modalidade, a data e a referência da proposta de cada operadora.', '', '', '', '', ''];
+  const data = [header, products, ...criteria]
+    .map((row) => row.map((cell) => `"${cell.replaceAll('"', '""')}"`).join(';'))
+    .join('\r\n');
+  return `\uFEFF${data}\r\n`;
+}
+
 function renderOperatorPage(operator, operators, guides) {
   const route = operatorRoute(operator);
   const canonical = `${siteUrl}${route}`;
@@ -645,7 +671,7 @@ ${editorialNav('operators')}
         </div>
       </header>
       <nav class="operator-reading-nav" aria-label="Assuntos desta análise">
-        <div><a href="#visao-geral">Visão geral</a><a href="#produtos">Soluções</a><a href="#na-pratica">Na prática</a><a href="#checklist">Checklist</a><a href="#custos">Custos</a><a href="#implantacao">Implantação</a><a href="#duvidas">Dúvidas</a><a href="#atendimento">Atendimento</a></div>
+        <div><a href="#visao-geral">Visão geral</a><a href="#produtos">Soluções</a><a href="#na-pratica">Na prática</a><a href="#checklist">Checklist</a>${guide.comparisonMatrix ? '<a href="#matriz-rh">Matriz para RH</a>' : ''}<a href="#custos">Custos</a><a href="#implantacao">Implantação</a><a href="#duvidas">Dúvidas</a><a href="#atendimento">Atendimento</a></div>
         <span class="operator-reading-progress" data-reading-progress aria-hidden="true"></span>
       </nav>
       ${guide.evaluationCriteria ? `<section class="operator-evaluation operator-section" aria-labelledby="operator-evaluation-title">
@@ -698,7 +724,7 @@ ${editorialNav('operators')}
         </div>
         <ol>${operator.evaluate.map((item, index) => `<li data-viewport-reveal><label><input type="checkbox"><span class="operator-step" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><span>${operatorText(item)}</span></label></li>`).join('')}</ol>
       </section>
-      <section class="operator-costs operator-section" id="custos">
+      ${guide.comparisonMatrix ? renderComparisonMatrix(guide.comparisonMatrix) + '\n      ' : ''}<section class="operator-costs operator-section" id="custos">
         <div data-viewport-reveal><p class="operator-page__label">Além do preço anunciado</p><h2>O custo não termina na proposta.</h2><p>Ao comparar ${escapeHtml(operator.name)}, coloque na mesma conta <strong>condições comerciais, esforço de gestão e transição</strong>. Uma taxa isolada não descreve tudo o que a operação vai exigir.</p><p>Peça uma proposta com produto, categorias, serviços incluídos e validade. Diferencie preço recorrente de condição promocional e solicite os prazos de emissão, crédito e atendimento. O que não estiver claro precisa virar uma pergunta, não uma suposição.</p></div>
         <dl data-viewport-reveal><div><dt>Contrato</dt><dd>Taxas, serviços, vigência, obrigações e condições de saída documentados.</dd></div><div><dt>Rotina do RH</dt><dd>Pedidos, cadastros, exceções e relatórios demonstrados com exemplos da empresa.</dd></div><div><dt>Experiência do time</dt><dd>Rede útil, orientação de uso e caminho de atendimento quando algo não funciona.</dd></div></dl>
       </section>
@@ -792,7 +818,7 @@ function renderSitemap(posts, operators) {
     ...['/contato/', '/ja-tenho-cartao/', '/quiz-rede-aberta-ou-fechada/', '/politica-de-privacidade/'].map(route => ({ loc: `${siteUrl}${route}`, lastmod: '2026-10-06', changefreq: 'monthly', priority: '0.7' })),
     ...operators.map((operator) => ({
       loc: `${siteUrl}${operatorRoute(operator)}`,
-      lastmod: [operator.checkedAt, '2026-10-06'].sort().at(-1),
+      lastmod: [operator.updatedAt || operator.checkedAt, '2026-10-06'].sort().at(-1),
       changefreq: 'monthly',
       priority: '0.8'
     })),
@@ -848,6 +874,10 @@ export async function buildSite() {
   }
   for (const operator of operators) {
     await writeRoute(operatorRoute(operator), renderOperatorPage(operator, operators, guides));
+  }
+  const comparisonMatrix = guides['ticket-beneficios']?.comparisonMatrix;
+  if (comparisonMatrix) {
+    await fs.writeFile(path.join(projectDir, 'assets', 'matriz-cartoes-rh.csv'), renderComparisonWorksheet(comparisonMatrix), 'utf8');
   }
   await fs.writeFile(path.join(projectDir, 'sitemap.xml'), renderSitemap(posts, operators), 'utf8');
   console.log(`Build completed with ${posts.length} visible posts (${publishedScheduled.length} scheduled published, ${editorial.length} editorial) and ${operators.length} operator pages.`);

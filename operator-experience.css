@@ -68,6 +68,7 @@ html { scroll-behavior: smooth; }
 .operator-page__hero--ifood .operator-page__card img { width: 100px; }
 .operator-page__hero--valecard .operator-page__card img { width: 110px; }
 .operator-page__hero--pluxee .operator-page__card img { width: 132px; }
+.operator-page__hero--ticket { height: auto; }
 .operator-page__hero--ticket .operator-page__card img { width: 140px; }
 .operator-reading-nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97); border-bottom: 1px solid #d6e2dc; min-height: 64px; }
 .operator-reading-nav > div { max-width: 1164px; margin: auto; padding: 0 24px; display: flex; gap: 30px; overflow-x: auto; scrollbar-width: thin; }
@@ -89,6 +90,21 @@ html { scroll-behavior: smooth; }
 .operator-section { max-width: 1120px; margin: auto; padding: 70px 28px; }
 .operator-section-heading { max-width: 780px; margin-bottom: 38px; }
 .operator-section-heading > p:not(.operator-page__label) { color: #244c43; }
+.operator-matrix__criteria { margin: 0 0 28px; }
+.operator-matrix__criteria > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 6px 24px;
+  padding: 15px 0;
+  border-top: 1px solid #d6e2dc;
+}
+.operator-matrix__criteria dt { font-weight: 750; }
+.operator-matrix__criteria dd { margin: 0; color: #244c43; }
+.operator-matrix__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+.operator-matrix__actions a:not(.operator-page__button) { color: #103f3b; text-decoration: underline; }
+@media (max-width: 600px) {
+  .operator-matrix__criteria > div { grid-template-columns: minmax(0, 1fr); }
+}
 .operator-value { padding-top: 42px; }
 .operator-value-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 38px; margin-bottom: 32px; }
 .operator-value-grid article { border-top: 3px solid #da9f3c; padding-top: 22px; min-width: 0; }

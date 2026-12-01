@@ -223,11 +223,18 @@
   },
   "ticket-beneficios": {
     "image": "uso-restaurante",
-    "lead": "Alimentação, Restaurante ou Flex: comece pelo jeito que o time usa.",
+    "lead": "Compare Ticket Alimentação, Restaurante e Flex pela aceitação, implantação e rotina do RH.",
     "focus": "Modalidade, rede credenciada e carga mensal",
+    "comparisonMatrix": [
+      {"criterion": "Aceitação por unidade", "evidence": "Confira a mesma lista de mercados e restaurantes para cada proposta. Registre quais locais aceitam o produto, o saldo aplicável e o que ficou pendente."},
+      {"criterion": "Implantação e primeiro crédito", "evidence": "Peça o cronograma de cadastro, entrega e primeiro crédito. Anote o prazo, quem responde por cada etapa e o que precisa estar pronto para a troca."},
+      {"criterion": "Gestão no RH", "evidence": "Simule uma admissão, um ajuste e o fechamento mensal. Registre as permissões, os relatórios disponíveis e as tarefas que ainda ficam manuais."},
+      {"criterion": "Suporte", "evidence": "Simule uma compra recusada e um problema de crédito. Anote os canais para RH e colaboradores, o prazo informado e quem assume se o caso precisar subir de nível."},
+      {"criterion": "Condições comerciais", "evidence": "Compare propostas com o mesmo número de pessoas e modalidades. Registre os serviços incluídos, a vigência, as taxas e as condições de saída."}
+    ],
     "campaign": {
       "headline": "Ticket para as compras, para o almoço e para o jeito do seu time.",
-      "pitch": "Compare Ticket Alimentação, Restaurante e Flex com as rotinas dos seus colaboradores. Encontre os critérios para escolher a modalidade e organizar uma operação de cartões que sua empresa consiga acompanhar.",
+      "pitch": "Use a matriz para conferir a rede nos locais onde o time usa o cartão e registrar prazos, condições da proposta e canais de atendimento.",
       "paragraphs": [
         "O cartão certo começa por uma pergunta simples: como seu time se alimenta no dia a dia? Há quem compre alimentos para casa, quem almoce perto da empresa e quem precise combinar as duas situações. Ao conhecer Ticket Alimentação, Restaurante e Flex, coloque essas diferenças no centro da conversa. A modalidade precisa acompanhar a política da empresa e a experiência dos colaboradores.",
         "A Ticket pode entrar tanto na comparação do primeiro benefício quanto na revisão de uma operação já existente. A consultoria ajuda a transformar essa intenção em um escopo: quais públicos serão atendidos, que locais precisam entrar na validação e como o RH fará os pedidos e acompanhará o crédito. Uma proposta fica mais convincente quando sua empresa consegue enxergar o caminho entre a contratação e o primeiro uso."

@@ -3,8 +3,8 @@
     "slug": "ticket-beneficios",
     "name": "Ticket Benefícios",
     "eyebrow": "Alimentação, refeição e rotina do RH",
-    "title": "Ticket para empresas: compare VA e VR antes de contratar",
-    "description": "Vai contratar Ticket para sua empresa? Avalie alimentação, refeição, aceitação local e implantação com análise consultiva para o RH.",
+    "title": "Ticket Alimentação e Refeição para empresas | Guia para RH",
+    "description": "Compare Ticket Alimentação, Restaurante e Flex para sua empresa. Veja como conferir aceitação, implantação e suporte e baixe a matriz de comparação para RH.",
     "keywords": [
       "Ticket Alimentação",
       "Ticket Restaurante",
@@ -88,7 +88,8 @@
       }
     ],
     "checkedAt": "2026-11-21",
-    "heading": "Ticket para empresas: análise de VA e VR",
+    "heading": "Ticket Alimentação e Refeição para empresas",
+    "updatedAt": "2026-12-01",
     "appendSiteName": false
   },
   {
