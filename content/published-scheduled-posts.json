@@ -1,6 +1,81 @@
 [
   {
     "status": "published",
+    "publishAt": "2026-12-03T15:00:00.000Z",
+    "title": "Admissão e desligamento no cartão de benefícios: controles para evitar divergências",
+    "shortTitle": "Admissão e desligamento",
+    "slug": "admissao-desligamento-cartao-beneficios-controles",
+    "category": "Operação de RH",
+    "description": "Organize admissões, desligamentos e alterações no cartão de benefícios com controles de corte, evidência e conciliação.",
+    "keywords": [
+      "admissão cartão de benefícios",
+      "desligamento benefícios",
+      "operação de RH",
+      "gestão de cartões",
+      "conciliação de benefícios"
+    ],
+    "hashtags": [
+      "#OperacaoDeRH",
+      "#Admissao",
+      "#Desligamento",
+      "#GestaoDeBeneficios",
+      "#ConsultoriaVR"
+    ],
+    "readTime": 7,
+    "image": "scheduled-08.png",
+    "imageAlt": "Fluxo de admissão e desligamento integrado à gestão de benefícios",
+    "imagePrompt": "Imagem editorial sobre admissão e desligamento, sem texto, sem marcas reais e com paleta Hirayama.",
+    "intro": [
+      "Admissões e desligamentos concentram boa parte das exceções na gestão de benefícios. Datas, proporcionalidade, envio de dados e confirmação precisam conversar com folha e fornecedor.",
+      "Um fluxo simples e documentado reduz dependência de memória e ajuda o RH a identificar rapidamente onde uma divergência começou."
+    ],
+    "sections": [
+      {
+        "heading": "Por que este tema importa",
+        "paragraphs": [
+          "O processo deve indicar fonte do dado, data de corte, responsável pelo envio e evidência de processamento. Alterações salariais, transferências e afastamentos também precisam de regra.",
+          "A confirmação do fornecedor é parte do fluxo. Enviar uma planilha não garante que todas as movimentações foram aceitas sem erro."
+        ]
+      },
+      {
+        "heading": "Riscos que merecem atenção",
+        "paragraphs": [
+          "Sem reconciliação, um colaborador pode ficar sem carga ou permanecer ativo após desligamento. Correções posteriores consomem tempo e podem afetar a experiência.",
+          "Processos diferentes por unidade ou analista dificultam auditoria e continuidade em férias, substituições ou crescimento da equipe."
+        ]
+      },
+      {
+        "heading": "Checklist para o RH",
+        "bullets": [
+          "Definir fonte oficial para cada dado cadastral.",
+          "Documentar cortes, proporcionalidade e exceções.",
+          "Exigir retorno de processamento do fornecedor.",
+          "Conciliar movimentações com folha e faturamento.",
+          "Manter trilha de alterações e responsáveis."
+        ]
+      },
+      {
+        "heading": "Como conduzir a decisão",
+        "paragraphs": [
+          "Ao comparar fornecedores, o RH deve testar como essas movimentações acontecem no portal ou integração. O cenário real revela mais do que uma demonstração genérica.",
+          "A escolha precisa considerar volume, frequência e capacidade interna, sem pressupor que mais automação elimina a necessidade de controles."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qual é o principal controle em admissões?",
+        "answer": "Garantir que dado, elegibilidade, valor e data de início sejam confirmados antes da primeira carga."
+      },
+      {
+        "question": "Integração elimina erros de desligamento?",
+        "answer": "Não por completo. Integrações reduzem tarefas manuais, mas ainda exigem regras, retornos e reconciliação de exceções."
+      }
+    ],
+    "publishedAt": "2026-12-04T08:43:19.800Z"
+  },
+  {
+    "status": "published",
     "publishAt": "2026-11-26T15:00:00.000Z",
     "title": "Benefícios corporativos em empresas com várias unidades: como padronizar sem ignorar diferenças",
     "shortTitle": "Benefícios multiunidade",

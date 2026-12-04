@@ -1131,7 +1131,7 @@
     "publishedAt": "2026-11-26T23:40:10.014Z"
   },
   {
-    "status": "scheduled",
+    "status": "published",
     "publishAt": "2026-12-03T15:00:00.000Z",
     "title": "Admissão e desligamento no cartão de benefícios: controles para evitar divergências",
     "shortTitle": "Admissão e desligamento",
@@ -1202,7 +1202,8 @@
         "question": "Integração elimina erros de desligamento?",
         "answer": "Não por completo. Integrações reduzem tarefas manuais, mas ainda exigem regras, retornos e reconciliação de exceções."
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T08:43:19.800Z"
   },
   {
     "status": "scheduled",
