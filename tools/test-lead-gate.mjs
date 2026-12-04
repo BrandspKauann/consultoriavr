@@ -98,10 +98,12 @@ try {
     assert.equal(await page.evaluate(() => JSON.parse(sessionStorage.getItem('qa:events')).filter(x => x === 'generate_lead').length), leadsBefore + 1);
     assert.equal(await page.evaluate(() => window.dataLayer.filter(x => x.event === 'thank_you_view').length), 1);
     const payload = await (await context.request.get(`${base}/__test__/last`)).json();
-    assert.ok(payload.body.includes(`name="${kind}_answers"`));
-    assert.ok(payload.body.includes(expectedResult));
-    assert.ok(payload.body.includes(`/${route}/`));
-    assert.ok(payload.body.includes('gate'));
+    const envelope = JSON.parse(payload.body);
+    assert.equal(envelope.formId, 'contato_consultoria_vr');
+    assert.ok(envelope.fields[`${kind}_answers`]);
+    assert.equal(envelope.fields[`${kind}_result`], expectedResult);
+    assert.equal(envelope.fields.origin_page, `/${route}/`);
+    assert.equal(envelope.fields.utm_campaign, 'gate');
     const storage = await page.evaluate(() => Object.entries(sessionStorage).filter(([key]) => key.startsWith('vr:')).map(([,value]) => value).join(' '));
     assert.ok(!storage.includes('qa@empresa.example') && !storage.includes('Teste local'));
     console.log(`${kind}: immediate result without contact/POST, review, optional consultation, validation, retry and analytics passed`);

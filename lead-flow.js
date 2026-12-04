@@ -1,4 +1,5 @@
 import { validCnpj, maskCnpj, validCorporateEmail, validPhone, diagnosticQuestions, quizQuestions, diagnosticResult, quizResult, answerLabels, OPERATORS, VOLUMES } from './lead-core.mjs';
+import { createLeadSender } from './lead-submission.mjs';
 import './site-motion.js';
 
 const track = (event, parameters = {}) => {
@@ -32,6 +33,7 @@ document.addEventListener('click', event => {
 });
 
 for (const form of document.querySelectorAll('[data-lead-form]')) {
+  const sendLead = createLeadSender(form.id);
   const field = name => form.elements.namedItem(name);
   const status = form.querySelector('.form-note');
   const cnpj = field('cnpj');
@@ -82,8 +84,7 @@ for (const form of document.querySelectorAll('[data-lead-form]')) {
     form.setAttribute('aria-busy', 'true');
     status.textContent = 'Enviando sua solicitação…';
     try {
-      const response = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-      if (!response.ok) throw new Error('Submission rejected');
+      await sendLead(new FormData(form));
       // Only enumerated business categories enter measurement, never personal or free-text fields.
       const metadata = { form_id: form.id, solution_kind: field('solution_kind').value, employee_range: field('employees').value, operator: field('operator').value, priority: field('priority').value };
       track('contact_submit', metadata);

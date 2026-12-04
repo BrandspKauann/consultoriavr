@@ -24,7 +24,7 @@ http.createServer(async (req, res) => {
     for await (const chunk of req) body += chunk;
     lastSubmission = { contentType: req.headers['content-type'], body };
     res.writeHead(failNext ? 503 : 200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ ok: !failNext }));
+    res.end(JSON.stringify({ accepted: !failNext }));
     failNext = false;
     return;
   }
@@ -36,6 +36,9 @@ http.createServer(async (req, res) => {
     if (file.endsWith('.html')) {
       // Test-only delivery captures submissions locally and removes external measurement.
       content = Buffer.from(content.toString().replaceAll('action="https://formspree.io/f/mbdppnkr"', 'action="/__test__/submit"').replace(/<script>\(function\(w,d,s,l,i\)[\s\S]*?<\/script>/g, '').replace(/<noscript><iframe[\s\S]*?<\/iframe><\/noscript>/g, ''));
+    }
+    if (path.basename(file) === 'lead-submission.mjs') {
+      content = Buffer.from(content.toString().replace('https://gestao-sites-two.vercel.app/api/leads/formspree/consultoria-rh', '/__test__/submit'));
     }
     res.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream' });
     res.end(content);
