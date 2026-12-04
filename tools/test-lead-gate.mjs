@@ -30,7 +30,7 @@ try {
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  // All submissions go to the isolated server, never Formspree or Analytics.
+  // All submissions go to the isolated server, never the live Hub or Analytics.
   await page.route('https://**/*', route => route.abort());
   let submissions = 0;
   page.on('request', request => { if (request.method() === 'POST') submissions++; });

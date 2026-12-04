@@ -1,5 +1,5 @@
 import { validCnpj, maskCnpj, validCorporateEmail, validPhone, diagnosticQuestions, quizQuestions, diagnosticResult, quizResult, answerLabels, OPERATORS, VOLUMES } from './lead-core.mjs';
-import { createLeadSender } from './lead-submission.mjs';
+import { CAMPAIGN_KEYS, createLeadSender, deliveryContext } from './lead-submission.mjs';
 import './site-motion.js';
 
 const track = (event, parameters = {}) => {
@@ -16,11 +16,13 @@ const remember = (key, value) => write(key, { ...value, expires: Date.now() + 30
 
 const search = new URLSearchParams(location.search);
 const campaign = {};
-for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) {
+for (const key of CAMPAIGN_KEYS) {
   const value = search.get(key);
   if (value && /^[a-zA-Z0-9_ .-]{1,120}$/.test(value)) campaign[key] = value;
 }
 if (Object.keys(campaign).length) remember('campaign', campaign);
+const referringDomain = deliveryContext(location, document.referrer).referrer_domain;
+if (referringDomain) remember('referrer', { domain: referringDomain });
 
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href]');
@@ -77,14 +79,15 @@ for (const form of document.querySelectorAll('[data-lead-form]')) {
       field(`${kind}_result`).value = evaluation?.result.category || '';
       field(`${kind}_answers`).value = evaluation ? JSON.stringify(evaluation.labels) : '';
     }
-    field('_subject').value = `Lead ConsultoriaVR | ${field('solution_kind').value} | ${field('employees').value} | ${field('operator').value} | ${field('priority').value}`;
     const label = button.textContent;
     button.disabled = true;
     button.textContent = 'Enviando…';
     form.setAttribute('aria-busy', 'true');
     status.textContent = 'Enviando sua solicitação…';
     try {
-      await sendLead(new FormData(form));
+      const priorReferrer = fresh('referrer')?.domain;
+      const reference = priorReferrer ? `https://${priorReferrer}` : document.referrer;
+      await sendLead(new FormData(form), deliveryContext(location, reference, campaigns));
       // Only enumerated business categories enter measurement, never personal or free-text fields.
       const metadata = { form_id: form.id, solution_kind: field('solution_kind').value, employee_range: field('employees').value, operator: field('operator').value, priority: field('priority').value };
       track('contact_submit', metadata);

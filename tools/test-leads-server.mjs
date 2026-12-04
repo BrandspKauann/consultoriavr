@@ -35,10 +35,10 @@ http.createServer(async (req, res) => {
     let content = await fs.readFile(file);
     if (file.endsWith('.html')) {
       // Test-only delivery captures submissions locally and removes external measurement.
-      content = Buffer.from(content.toString().replaceAll('action="https://formspree.io/f/mbdppnkr"', 'action="/__test__/submit"').replace(/<script>\(function\(w,d,s,l,i\)[\s\S]*?<\/script>/g, '').replace(/<noscript><iframe[\s\S]*?<\/iframe><\/noscript>/g, ''));
+      content = Buffer.from(content.toString().replace(/action="https:\/\/gestao-sites-two\.vercel\.app\/api\/leads\/forms\/consultoria-rh\?formId=[^"]+"/g, 'action="/__test__/submit"').replace(/<script>\(function\(w,d,s,l,i\)[\s\S]*?<\/script>/g, '').replace(/<noscript><iframe[\s\S]*?<\/iframe><\/noscript>/g, ''));
     }
     if (path.basename(file) === 'lead-submission.mjs') {
-      content = Buffer.from(content.toString().replace('https://gestao-sites-two.vercel.app/api/leads/formspree/consultoria-rh', '/__test__/submit'));
+      content = Buffer.from(content.toString().replace('https://gestao-sites-two.vercel.app/api/leads/forms/consultoria-rh', '/__test__/submit'));
     }
     res.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream' });
     res.end(content);
