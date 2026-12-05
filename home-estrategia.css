@@ -1,6 +1,8 @@
+html { --strategy-topbar-height: 69px; }
+
 .strategy-topbar {
   --strategy-green: #005633;
-  height: 92px;
+  height: var(--strategy-topbar-height);
   padding-inline: max(32px, calc((100% - 1516px) / 2), 4.65%);
   background: #fcfbf9;
   border-bottom: 0;
@@ -8,7 +10,7 @@
 
 .strategy-topbar .brand {
   color: #07392e;
-  font-size: 36px;
+  font-size: 27px;
   line-height: 1.05;
   letter-spacing: 0;
 }
@@ -17,12 +19,12 @@
 
 .strategy-topbar .brand-signature {
   color: #092f2e;
-  font-size: 15px;
+  font-size: 11.25px;
   line-height: 1.25;
 }
 
-.strategy-topbar nav { gap: 32px; }
-.strategy-topbar nav a { color: #092f2e; font-size: 20px; font-weight: 750; }
+.strategy-topbar nav { gap: 24px; }
+.strategy-topbar nav a { color: #092f2e; font-size: 15px; font-weight: 750; }
 
 .strategy-topbar .nav-contact,
 .strategy-button {
@@ -42,7 +44,12 @@
   box-shadow: none;
 }
 
-.strategy-topbar .nav-contact { min-height: 54px; }
+.strategy-topbar .nav-contact {
+  min-height: 41px;
+  gap: 7.5px;
+  padding: 10.5px 18px;
+  border-radius: 9px;
+}
 .strategy-topbar .nav-contact:hover,
 .strategy-button:hover { background: #00452a; }
 
@@ -155,15 +162,16 @@
 .strategy-proof li + li { border-left: 1px solid #d2d6cb; padding-left: 20px; }
 .strategy-proof svg { width: 37px; height: 37px; color: var(--strategy-green); }
 
-main section[id] { scroll-margin-top: 104px; }
+main section[id] { scroll-margin-top: calc(var(--strategy-topbar-height) + 12px); }
 
 @media (min-width: 1540px) {
-  .strategy-topbar { height: 102px; padding-right: max(42px, calc((100% - 1588px) / 2)); }
-  .strategy-topbar .brand { font-size: 42px; }
-  .strategy-topbar .brand-signature { font-size: 17px; }
-  .strategy-topbar nav { gap: 40px; }
-  .strategy-topbar nav a { font-size: 23px; }
-  .strategy-topbar .nav-contact { min-height: 62px; padding-inline: 28px; }
+  html { --strategy-topbar-height: 76.5px; }
+  .strategy-topbar { padding-right: max(42px, calc((100% - 1588px) / 2)); }
+  .strategy-topbar .brand { font-size: 31.5px; }
+  .strategy-topbar .brand-signature { font-size: 12.75px; }
+  .strategy-topbar nav { gap: 30px; }
+  .strategy-topbar nav a { font-size: 17.25px; }
+  .strategy-topbar .nav-contact { min-height: 46.5px; padding-inline: 21px; }
   .strategy-hero { min-height: min(50vw, 839px, max(680px, calc(100svh - 114px))); }
   .strategy-label { font-size: 22px; margin-bottom: 35px; }
   .strategy-hero h1 { font-size: 48px; }
@@ -176,10 +184,10 @@ main section[id] { scroll-margin-top: 104px; }
 }
 
 @media (max-width: 1240px) {
-  .strategy-topbar .brand { font-size: 30px; }
-  .strategy-topbar .brand-signature { font-size: 12px; }
-  .strategy-topbar nav { gap: 22px; }
-  .strategy-topbar nav a { font-size: 16px; }
+  .strategy-topbar .brand { font-size: 22.5px; }
+  .strategy-topbar .brand-signature { font-size: 10px; }
+  .strategy-topbar nav { gap: 16.5px; }
+  .strategy-topbar nav a { font-size: 13px; }
   .strategy-hero h1 { font-size: 36px; }
   .strategy-copy { font-size: 20px; }
   .strategy-button { font-size: 16px; padding-inline: 17px; min-height: 52px; }
@@ -190,12 +198,13 @@ main section[id] { scroll-margin-top: 104px; }
 }
 
 @media (max-width: 940px) {
-  .strategy-topbar { height: 72px; padding-inline: 24px; }
+  html { --strategy-topbar-height: 54px; }
+  .strategy-topbar { padding-inline: 24px; }
   .strategy-topbar .menu-toggle { display: grid; place-items: center; min-width: 44px; min-height: 44px; }
   .strategy-topbar nav {
     display: none;
     position: absolute;
-    inset: 72px 0 auto;
+    inset: 100% 0 auto;
     padding: 10px 24px 22px;
     flex-direction: column;
     align-items: stretch;
@@ -204,8 +213,8 @@ main section[id] { scroll-margin-top: 104px; }
     box-shadow: 0 12px 24px #102f2c1f;
   }
   .strategy-topbar nav.open { display: flex; }
-  .strategy-topbar nav a { padding: 12px 0; border-bottom: 1px solid #d7dfd9; }
-  .strategy-topbar .nav-contact { margin-top: 12px; }
+  .strategy-topbar nav a { min-height: 44px; padding: 12px 0; border-bottom: 1px solid #d7dfd9; font-size: 16px; }
+  .strategy-topbar .nav-contact { min-height: 44px; margin-top: 12px; }
   .strategy-hero { flex-direction: column; min-height: 0; }
   .strategy-content { width: min(100%, 680px); margin: 0; padding: 44px 24px 0; }
   .strategy-art {
@@ -221,13 +230,12 @@ main section[id] { scroll-margin-top: 104px; }
   .strategy-hero h1 { font-size: 38px; }
   .strategy-copy { margin: 20px 0 24px; }
   .strategy-proof { margin-top: 28px; }
-  main section[id] { scroll-margin-top: 86px; }
 }
 
 @media (max-width: 480px) {
   .strategy-topbar { padding-inline: 18px; }
-  .strategy-topbar .brand { font-size: 26px; }
-  .strategy-topbar .brand-signature { font-size: 11px; }
+  .strategy-topbar .brand { font-size: 19.5px; }
+  .strategy-topbar .brand-signature { font-size: 10px; }
   .strategy-content { padding: 32px 18px 0; }
   .strategy-hero h1 { font-size: 32px; }
   .strategy-copy { font-size: 17px; }
