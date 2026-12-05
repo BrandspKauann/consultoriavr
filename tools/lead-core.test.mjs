@@ -88,7 +88,7 @@ test('payroll landing is moved out of the site with a permanent redirect', async
 test('generated pages retain static SEO, qualified contact and no future articles', async () => {
   const root = new URL('../', import.meta.url);
   const home = await fs.readFile(new URL('index.html', root), 'utf8');
-  assert.match(home, /Benefícios alinhados à sua empresa/);
+  assert.match(home, /<h1 id="hero-title">Vale-Refeição, Vale-Alimentação .*e benefícios flexíveis com .*<em>estratégia e segurança\.<\/em><\/h1>/);
   assert.match(home, /Analisar o perfil da empresa/);
   assert.doesNotMatch(home, /Informe seus dados ao final para acessar o resultado/);
   const sitemap = await fs.readFile(new URL('sitemap.xml', root), 'utf8');
