@@ -1,4 +1,4 @@
-import { contactForm } from './lead-form.mjs?v=popup-v1';
+import { contactForm } from './lead-form.mjs?v=popup-v2';
 import { CAMPAIGN_KEYS, createLeadSender, deliveryContext } from './lead-submission.mjs';
 import './site-motion.js';
 

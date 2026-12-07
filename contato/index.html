@@ -25,10 +25,10 @@
     <meta name="twitter:image" content="https://www.consultoriavr.com.br/hero-reuniao-empresarial.jpg" />
     <meta name="theme-color" content="#103F3B" />
     <link rel="stylesheet" href="/seo-fallback-hirayama.css" />
-    <link rel="stylesheet" href="/lead-flow.css?v=popup-v1" />
+    <link rel="stylesheet" href="/lead-flow.css?v=popup-v2" />
     <link rel="stylesheet" href="/operator-experience.css" />
     <link rel="stylesheet" href="/profile-cta.css" />
-    <script type="module" src="/lead-flow.js?v=popup-v1"></script>
+    <script type="module" src="/lead-flow.js?v=popup-v2"></script>
 
   </head><body>    <nav class="operator-page__nav" aria-label="Navegação principal">
       <a class="operator-page__brand" href="/">Consultoria<span>VR</span><small class="brand-signature">by Hirayama Corretora &amp; Consultoria</small></a>
@@ -37,22 +37,22 @@
         <a href="/conteudo/">Conteúdos</a>
         <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
       </div>
-    </nav><main class="lead-page"><section class="contact-page"><div><p class="kicker">Consultoria VR by Hirayama</p><h1>Fale com um consultor</h1><p>Informe os dados da empresa para conversar com nossa equipe sobre cartões e benefícios.</p><a class="button" href="#diagnostico">Solicitar análise</a></div><div id="diagnostico"><form id="contact-form" class="qualified-form" data-lead-form action="https://gestao-sites-two.vercel.app/api/leads/forms/consultoria-rh?formId=contato_consultoria_vr" method="POST">
+    </nav><main class="lead-page"><section class="contact-page"><div><p class="kicker">Consultoria VR by Hirayama</p><h1>Fale com um consultor</h1><p>Informe os dados da empresa para conversar com nossa equipe sobre cartões e benefícios.</p><a class="button" href="#diagnostico">Solicitar análise</a></div><div id="diagnostico"><form id="contact-form" class="qualified-form vr-contact-form" data-lead-form action="https://gestao-sites-two.vercel.app/api/leads/forms/consultoria-rh?formId=contato_consultoria_vr" method="POST">
     <div class="form-grid">
       <label>Nome<input name="name" autocomplete="name" maxlength="120" required autofocus></label>
       <label>Empresa<input name="company" autocomplete="organization" maxlength="160" required></label>
-      <label>E-mail<input name="email" type="email" autocomplete="email" maxlength="160" required></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email" placeholder="nome@exemplo.com" maxlength="160" required></label>
       <label>Telefone com DDD<input name="phone" type="tel" autocomplete="tel" placeholder="(11) 99999-9999" maxlength="24" required></label>
       <label>Número de funcionários<select name="employees" required><option value="">Selecione</option><option>Até 50</option><option>51 a 200</option><option>201 a 1.000</option><option>Mais de 1.000</option></select></label>
       <label>Já tem operadora?<select name="operator" required><option value="">Selecione</option><option>Sim</option><option>Não</option></select></label>
     </div>
-    <fieldset class="interest-fields"><legend>Soluções de interesse <small>Selecione ao menos uma</small></legend>
+    <fieldset class="interest-fields"><legend>Soluções de interesse <small>Selecione pelo menos uma</small></legend>
       <label><input type="checkbox" name="interests" value="VR e VA"> VR e VA</label><label><input type="checkbox" name="interests" value="Multibenefícios"> Multibenefícios</label><label><input type="checkbox" name="interests" value="Despesas"> Despesas</label><label><input type="checkbox" name="interests" value="Frota"> Frota</label><label><input type="checkbox" name="interests" value="Outros"> Outros</label>
     </fieldset>
     <label class="consent"><input type="checkbox" name="consent" value="Autorizo o contato para análise de benefícios e li a política de privacidade" checked required><span>Autorizo o contato da Hirayama sobre minha solicitação. <a href="/politica-de-privacidade/">Política de privacidade</a>.</span></label>
     <input type="hidden" name="solution_kind" value="Cartões e benefícios">
     <label class="form-honeypot" aria-hidden="true">Não preencha<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
-    <button class="button" type="submit">Solicitar análise</button>
+    <button class="button vr-contact-submit" type="submit">Solicitar análise</button>
     <p class="form-note" role="status" aria-live="polite"></p>
   </form></div></section></main><footer class="institutional-footer">
   <div><a class="footer-brand" href="/">Consultoria<span>VR</span></a><p>by Hirayama Corretora &amp; Consultoria</p><p>Cartões de alimentação, refeição e benefícios flexíveis com critério.</p></div>

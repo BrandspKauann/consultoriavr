@@ -218,10 +218,10 @@ ${noindex ? '    <meta name="robots" content="noindex, follow" />\n' : ''}    <m
     <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
     <meta name="theme-color" content="#103F3B" />
     <link rel="stylesheet" href="/seo-fallback-hirayama.css" />
-    <link rel="stylesheet" href="/lead-flow.css?v=popup-v1" />
+    <link rel="stylesheet" href="/lead-flow.css?v=popup-v2" />
     <link rel="stylesheet" href="/operator-experience.css" />
     <link rel="stylesheet" href="/profile-cta.css" />
-    <script type="module" src="/lead-flow.js?v=popup-v1"></script>
+    <script type="module" src="/lead-flow.js?v=popup-v2"></script>
 ${structuredData.map((item) => `    <script type="application/ld+json">${safeJson(item)}</script>`).join('\n')}
   </head>`;
 }
