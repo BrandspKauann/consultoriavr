@@ -29,23 +29,22 @@ test('corporate email and Brazilian cellphone validation', () => {
   for (const phone of ['(20) 99999-1234', '(11) 3333-1234', '(11) 99999-123', '119999912345']) assert.equal(validPhone(phone), false);
 });
 
-test('diagnostic boundaries 0/2, 3/5 and 6/8', () => {
+test('diagnostic evaluates three review points', () => {
   const baseline = Object.fromEntries(diagnosticQuestions.map(q => [q.id, 0]));
-  baseline.renewal = 1;
-  const signals = diagnosticQuestions.slice(2).map(q => ({ id: q.id, option: q.options.findIndex(x => x.points === 1) }));
-  for (let score = 0; score <= 8; score++) {
+  const signals = diagnosticQuestions.map(q => ({ id: q.id, option: q.options.findIndex(x => x.points === 1) }));
+  for (let score = 0; score <= 3; score++) {
     const answers = { ...baseline };
     for (const signal of signals.slice(0, score)) answers[signal.id] = signal.option;
     const result = diagnosticResult(answers);
     assert.equal(result.score, score);
-    assert.equal(result.category, score <= 2 ? 'Bem servida' : score <= 5 ? 'Pontos para ajustar' : 'Vale comparar o mercado');
+    assert.equal(result.category, score === 0 ? 'Bem servida' : score < 3 ? 'Pontos para ajustar' : 'Vale comparar o mercado');
     assert.ok(result.reasons.length);
-    assert.equal(Object.keys(answerLabels(diagnosticQuestions, answers)).length, 10);
+    assert.equal(Object.keys(answerLabels(diagnosticQuestions, answers)).length, 3);
   }
   assert.equal(diagnosticResult({}), null);
 });
 
-test('all quiz combinations follow the weighted three-point threshold', () => {
+test('all quiz combinations follow the weighted two-point threshold', () => {
   let checked = 0;
   let boundaries = new Set();
   function visit(index, answers) {
@@ -57,7 +56,7 @@ test('all quiz combinations follow the weighted three-point threshold', () => {
         return scores;
       }, { open: 0, closed: 0 });
       const difference = expected.open - expected.closed;
-      assert.equal(result.category, difference >= 3 ? 'Rede aberta' : difference <= -3 ? 'Rede fechada' : 'Modelo híbrido');
+      assert.equal(result.category, difference >= 2 ? 'Rede aberta' : difference <= -2 ? 'Rede fechada' : 'Modelo híbrido');
       assert.equal(result.priorities.length, 3);
       boundaries.add(difference);
       checked++;
@@ -67,8 +66,8 @@ test('all quiz combinations follow the weighted three-point threshold', () => {
     question.options.forEach((_, option) => visit(index + 1, { ...answers, [question.id]: option }));
   }
   visit(0, {});
-  assert.equal(checked, 432);
-  for (const difference of [-3, -2, 2, 3]) assert.ok(boundaries.has(difference));
+  assert.equal(checked, 27);
+  for (const difference of [-2, -1, 1, 2]) assert.ok(boundaries.has(difference));
   assert.equal(quizResult({}), null);
 });
 

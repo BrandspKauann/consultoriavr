@@ -1,4 +1,4 @@
-import { validCnpj, maskCnpj, validCorporateEmail, validPhone, diagnosticQuestions, quizQuestions, diagnosticResult, quizResult, answerLabels, OPERATORS, VOLUMES } from './lead-core.mjs';
+import { validCnpj, maskCnpj, validCorporateEmail, validPhone, diagnosticQuestions, quizQuestions, diagnosticResult, quizResult, answerLabels, OPERATORS, VOLUMES } from './lead-core.mjs?v=3-perguntas';
 import { CAMPAIGN_KEYS, createLeadSender, deliveryContext } from './lead-submission.mjs';
 import './site-motion.js';
 
@@ -112,10 +112,6 @@ for (const element of document.querySelectorAll('[data-wizard]')) {
   const calculate = kind === 'quiz' ? quizResult : diagnosticResult;
   const answers = {};
   const requestedOperator = search.get('operadora');
-  if (kind === 'diagnostic') {
-    const index = questions[0].options.findIndex(x => x.label === requestedOperator);
-    if (index >= 0) answers.operator = index;
-  }
   let step = 0;
   const form = element.querySelector('.wizard-form');
   const question = element.querySelector('.wizard-question');
@@ -157,7 +153,7 @@ for (const element of document.querySelectorAll('[data-wizard]')) {
     status.textContent = 'Resultado disponível · consultoria opcional';
     const operator = result.operator || (OPERATORS.includes(requestedOperator) ? requestedOperator : '');
     const contactUrl = `/contato/${operator ? `?operadora=${encodeURIComponent(operator)}` : ''}`;
-    resultBox.innerHTML = `<p class="kicker">${kind === 'quiz' ? 'Seu perfil de rede' : 'Sua leitura inicial'}</p><h2 tabindex="-1">${escape(result.category)}</h2>${kind === 'quiz' ? `<p>${escape(result.explanation)}</p><h3>O que priorizar na comparação</h3><ul>${result.priorities.map(x => `<li>${escape(x)}</li>`).join('')}</ul>` : `<p>${result.score} de 8 sinais de revisão. Esta é uma leitura das suas respostas, não um parecer sobre a operadora.</p><ul>${result.reasons.map(x => `<li>${escape(x)}</li>`).join('')}</ul>`}<p class="result-note">Esta orientação inicial não recomenda uma marca nem substitui a análise do contrato. Confirme aceitação nos locais de uso, regras dos saldos, enquadramento no PAT, serviços incluídos e condições comerciais antes de decidir.</p><div class="wizard-next-step"><h3>Quer transformar essa leitura em uma escolha?</h3><p>Seu resultado já está disponível. Se quiser comparar opções para sua empresa, a consultoria pode analisar os critérios com você. Nenhuma solicitação foi enviada pelo teste.</p><a class="button" href="${contactUrl}">${kind === 'quiz' ? 'Analisar esse perfil para minha empresa' : 'Analisar esse cenário para minha empresa'} →</a></div><button type="button" class="review-answers">Revisar minhas respostas</button>${kind === 'quiz' ? '<a class="result-secondary" href="/ja-tenho-cartao/">Já tenho cartão e quero revisar →</a>' : ''}`;
+    resultBox.innerHTML = `<p class="kicker">${kind === 'quiz' ? 'Seu perfil de rede' : 'Sua leitura inicial'}</p><h2 tabindex="-1">${escape(result.category)}</h2>${kind === 'quiz' ? `<p>${escape(result.explanation)}</p><h3>O que priorizar na comparação</h3><ul>${result.priorities.map(x => `<li>${escape(x)}</li>`).join('')}</ul>` : `<p>${result.score} de ${questions.length} pontos de revisão. Esta é uma leitura das suas respostas, não um parecer sobre a operadora.</p><ul>${result.reasons.map(x => `<li>${escape(x)}</li>`).join('')}</ul>`}<p class="result-note">Esta orientação inicial não recomenda uma marca nem substitui a análise do contrato. Confirme aceitação nos locais de uso, regras dos saldos, enquadramento no PAT, serviços incluídos e condições comerciais antes de decidir.</p><div class="wizard-next-step"><h3>Quer transformar essa leitura em uma escolha?</h3><p>Seu resultado já está disponível. Se quiser comparar opções para sua empresa, a consultoria pode analisar os critérios com você. Nenhuma solicitação foi enviada pelo teste.</p><a class="button" href="${contactUrl}">${kind === 'quiz' ? 'Analisar esse perfil para minha empresa' : 'Analisar esse cenário para minha empresa'} →</a></div><button type="button" class="review-answers">Revisar minhas respostas</button>${kind === 'quiz' ? '<a class="result-secondary" href="/ja-tenho-cartao/">Já tenho cartão e quero revisar →</a>' : ''}`;
     resultBox.hidden = false;
     resultBox.querySelector('h2').focus();
   });

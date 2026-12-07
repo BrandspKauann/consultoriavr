@@ -42,26 +42,15 @@ export function validPhone(value) {
 const question = (id, title, options, hint = '') => ({ id, title, options: options.map(([label, points = 0, network = '']) => ({ label, points, network })), hint });
 
 export const diagnosticQuestions = [
-  question('operator', 'Qual operadora sua empresa utiliza hoje?', OPERATORS.filter(x => x !== 'Não temos').map(x => [x])),
-  question('employees', 'Quantas pessoas trabalham na empresa?', VOLUMES.map(x => [x])),
-  question('pat', 'A empresa está inscrita no PAT?', [['Sim'], ['Não', 1], ['Não sei', 1]], 'O resultado não substitui a análise da política de alimentação ou orientação jurídica e tributária.'),
-  question('extras', 'Você sabe quais serviços adicionais estão incluídos no contrato?', [['Sim, conhecemos e usamos'], ['Não há serviços adicionais', 1], ['Não sei o que está incluído', 1]], 'Serviços adicionais podem ter custo e condições de elegibilidade. Não são uma vantagem garantida.'),
-  question('expenses', 'A gestão de despesas está resolvida?', [['Sim, com solução e controles próprios'], ['Temos apenas VA e VR', 1], ['Não sei ou ainda usamos processos manuais', 1]], 'Ter só VA e VR não significa que o contrato esteja errado. A revisão verifica se existe uma necessidade não atendida.'),
-  question('acceptance', 'Com que frequência há reclamações de aceitação?', [['Nunca ou quase nunca'], ['Às vezes', 1], ['Com frequência', 1]]),
-  question('geography', 'Onde os colaboradores estão concentrados?', [['Região metropolitana'], ['Interior', 1], ['Várias cidades ou regiões', 1]], 'A dispersão geográfica é um sinal para conferir a rede local, não uma falha da operadora.'),
-  question('support', 'Como costuma funcionar o suporte?', [['Rápido e resolutivo'], ['Demora para resolver', 1], ['É difícil conseguir ajuda', 1]]),
-  question('effort', 'Quanto trabalho manual o benefício gera para o RH?', [['Pouco'], ['Moderado', 1], ['Muito', 1]]),
-  question('renewal', 'Quando o contrato precisa ser revisto ou renovado?', [['Em menos de 3 meses', 1], ['Entre 3 e 12 meses'], ['Não sei a data', 1]])
+  question('acceptance', 'O cartão funciona onde o time precisa usar?', [['Sim, quase sempre'], ['Há recusas em alguns locais', 1], ['Há recusas frequentes ou falta de rede', 1]]),
+  question('operations', 'Como estão o suporte e a rotina do RH?', [['Suporte resolve e a rotina é simples'], ['O suporte demora ou a rotina dá trabalho', 1], ['O suporte e a rotina precisam melhorar', 1]]),
+  question('renewal', 'Como está o contrato atual?', [['Os custos estão claros e a revisão está planejada'], ['Precisamos conferir custos ou serviços incluídos', 1], ['A renovação está próxima ou a data é incerta', 1]])
 ];
 
 export const quizQuestions = [
-  question('geography', 'Onde seu time está?', [['Região metropolitana', 2, 'closed'], ['Interior', 2, 'open'], ['Várias cidades ou regiões', 2, 'open']]),
-  question('stores', 'Onde as pessoas costumam usar o benefício?', [['Grandes redes', 1, 'closed'], ['Comércio de bairro', 1, 'open'], ['Nos dois tipos de estabelecimento']]),
-  question('policy', 'O que pesa mais na política da empresa?', [['Uma rede de estabelecimentos credenciados', 1, 'closed'], ['Mais possibilidades de escolha para o colaborador', 1, 'open']]),
-  question('pat', 'Qual cenário se aproxima da sua empresa?', [['Inscrita no PAT e quer conferir o enquadramento', 1, 'closed'], ['Não inscrita e quer comparar o pacote comercial', 1, 'open'], ['Precisa esclarecer esse ponto']], 'A inscrição no PAT não determina o tipo de rede. Os critérios regulatórios precisam ser validados à parte.'),
-  question('budget', 'Como está o orçamento para serviços adicionais?', [['Enxuto: queremos entender o que já está incluído', 1, 'open'], ['Há orçamento para avaliar serviços separadamente']]),
-  question('acceptance', 'Há dificuldade para usar o cartão nos locais da rotina?', [['Sim, com frequência', 1, 'open'], ['Raramente ou nunca', 1, 'closed']]),
-  question('categories', 'A empresa precisa de outras categorias além de alimentação e refeição?', [['Sim, queremos avaliar outras categorias', 1, 'open'], ['Não, o foco é alimentação e refeição', 1, 'closed']], 'Categorias e saldos devem respeitar as regras de cada benefício. Rede aberta não significa uso irrestrito.')
+  question('geography', 'Onde a equipe trabalha e usa o benefício?', [['Em uma região, com locais de uso conhecidos', 2, 'closed'], ['Em várias cidades ou regiões', 2, 'open'], ['Há equipes concentradas e equipes espalhadas']]),
+  question('stores', 'Onde o cartão precisa funcionar no dia a dia?', [['Em mercados e restaurantes já definidos', 1, 'closed'], ['Em uma variedade de comércios e restaurantes', 1, 'open'], ['Nos dois tipos de estabelecimento']]),
+  question('policy', 'O que a empresa prioriza nos benefícios?', [['VA e VR com uma rede conhecida', 1, 'closed'], ['Mais liberdade de escolha ou outras categorias', 1, 'open'], ['Equilibrar rede, flexibilidade e custos']])
 ];
 
 function selected(questions, answers) {
@@ -72,15 +61,13 @@ export function diagnosticResult(answers) {
   const options = selected(diagnosticQuestions, answers);
   if (options.some(x => !x)) return null;
   const score = options.reduce((sum, x) => sum + x.points, 0);
-  const category = score <= 2 ? 'Bem servida' : score <= 5 ? 'Pontos para ajustar' : 'Vale comparar o mercado';
+  const category = score === 0 ? 'Bem servida' : score < 3 ? 'Pontos para ajustar' : 'Vale comparar o mercado';
   const reasons = [];
-  if (answers.acceptance > 0 || answers.geography > 0) reasons.push('Confira os estabelecimentos usados pelo time, por cidade e turno. O tamanho anunciado da rede não substitui a validação local.');
-  if (answers.support > 0 || answers.effort > 0) reasons.push('Meça chamados e horas do RH. Atendimento e tarefas manuais podem pesar tanto quanto o preço da proposta.');
-  if (answers.pat > 0 || answers.extras > 0) reasons.push('Revise a política de alimentação, os serviços incluídos e a elegibilidade. Não presuma incentivos ou serviços gratuitos sem documentação.');
-  if (answers.expenses > 0) reasons.push('Se houver despesas corporativas, verifique controles, prestação de contas e conciliação. Se não houver essa demanda, manter somente VA e VR pode ser adequado.');
-  if (answers.renewal === 0 || answers.renewal === 2) reasons.push('Localize o contrato e a data de renovação antes de iniciar qualquer negociação. Antecedência ajuda a evitar decisões de última hora.');
-  if (!reasons.length) reasons.push('Seu relato indica uma operação organizada. Manter a solução atual pode ser o melhor caminho, com revisão periódica de rede, suporte e contrato.');
-  return { score, category, reasons, operator: options[0].label, employees: options[1].label };
+  if (answers.acceptance > 0) reasons.push('Confira a aceitação nos estabelecimentos usados pelo time, por cidade e turno.');
+  if (answers.operations > 0) reasons.push('Meça o tempo de resolução de chamados e as horas que o RH gasta em tarefas manuais.');
+  if (answers.renewal > 0) reasons.push('Confira a data de renovação, os custos e os serviços incluídos no contrato antes de negociar.');
+  if (!reasons.length) reasons.push('Seu relato indica uma operação organizada. Manter a solução atual pode fazer sentido, com revisão periódica de rede, suporte e contrato.');
+  return { score, category, reasons };
 }
 
 export function quizResult(answers) {
@@ -89,7 +76,7 @@ export function quizResult(answers) {
   const open = options.filter(x => x.network === 'open').reduce((s, x) => s + x.points, 0);
   const closed = options.filter(x => x.network === 'closed').reduce((s, x) => s + x.points, 0);
   const difference = open - closed;
-  const category = difference >= 3 ? 'Rede aberta' : difference <= -3 ? 'Rede fechada' : 'Modelo híbrido';
+  const category = difference >= 2 ? 'Rede aberta' : difference <= -2 ? 'Rede fechada' : 'Modelo híbrido';
   const explanations = {
     'Rede aberta': 'Seu perfil dá mais peso à dispersão geográfica e à variedade de estabelecimentos. Vale investigar cartões com aceitação por bandeira, sempre testando a categoria do saldo e os locais de uso.',
     'Rede fechada': 'Seu perfil dá mais peso a uma rede credenciada e a uma rotina já previsível. Vale conferir cobertura local, suporte e condições do produto, sem presumir que toda rede credenciada atende ao seu time.',
