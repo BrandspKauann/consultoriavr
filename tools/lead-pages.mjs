@@ -6,10 +6,6 @@ export const siteFooter = `<footer class="institutional-footer">
   <nav aria-label="Ecossistema Hirayama"><a href="https://www.hirayamacorretora.com.br/" rel="noopener">Hirayama Corretora</a><a href="https://gestaobeneficios.com.br/" rel="noopener">Gestão de benefícios</a><a href="https://www.linkedin.com/in/ewertonhirayama/" rel="noopener">Ewerton no LinkedIn</a><a href="/contato/">Falar com um consultor</a></nav>
 </footer>`;
 
-export function advisorSection() {
-  return `<section class="advisor section" aria-labelledby="advisor-title"><img src="/assets/people/ewerton-hirayama.jpg" alt="Ewerton Hirayama" width="480" height="600" loading="lazy"><div><p class="kicker">Quem faz a análise</p><h2 id="advisor-title">Ewerton Hirayama. Decisões sem achismo.</h2><p>Antes da consultoria, a experiência em finanças em empresas como Camargo Corrêa, Unilever e Schering trouxe uma leitura prática de orçamento, contratos e operação.</p><p>Na Hirayama, essa visão conecta a escolha do benefício ao dia a dia do RH e do financeiro. O caminho pode ser manter, renegociar ou trocar: primeiro entendemos o cenário, depois discutimos as alternativas.</p><a href="https://www.linkedin.com/in/ewertonhirayama/" rel="noopener">Conheça a trajetória no LinkedIn <span aria-hidden="true">→</span></a></div></section>`;
-}
-
 export function renderLeadPages({ head, nav, bodyTag, siteUrl }) {
   const page = (route, title, description, content, noindex = false) => `<!doctype html><html lang="pt-BR">${head({ title: `${title} | Consultoria VR`, description, canonical: `${siteUrl}${route}`, noindex })}<body>${bodyTag()}${nav()}<main class="lead-page">${content}</main>${siteFooter}</body></html>`;
   const intake = (title, description, formId) => `<section class="contact-page"><div><p class="kicker">Consultoria VR by Hirayama</p><h1>${title}</h1><p>${description}</p><a class="button" href="#diagnostico">Solicitar análise</a></div><div id="diagnostico">${contactForm(formId)}</div></section>`;
