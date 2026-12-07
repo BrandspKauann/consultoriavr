@@ -63,7 +63,9 @@ test('isolated build keeps future editorial and scheduled posts out of routes an
     for (const file of ['build.mjs', 'article-depth.mjs', 'lead-pages.mjs', 'home.html']) {
       await fs.copyFile(new URL(`tools/${file}`, root), path.join(workspace, 'tools', file));
     }
-    await fs.copyFile(new URL('lead-core.mjs', root), path.join(workspace, 'lead-core.mjs'));
+    for (const file of ['lead-core.mjs', 'lead-form.mjs']) {
+      await fs.copyFile(new URL(file, root), path.join(workspace, file));
+    }
     for (const file of ['scheduled-posts.json', 'published-scheduled-posts.json', 'operators.json', 'operator-support.json', 'operator-guides.json']) {
       await fs.copyFile(new URL(`content/${file}`, root), path.join(workspace, 'content', file));
     }

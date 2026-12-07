@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { articleDepthFor } from './article-depth.mjs';
-import { contactForm, advisorSection, siteFooter, renderLeadPages } from './lead-pages.mjs';
+import { advisorSection, siteFooter, renderLeadPages } from './lead-pages.mjs';
 
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const siteUrl = 'https://www.consultoriavr.com.br';
@@ -186,7 +186,7 @@ function editorialNav(current = '') {
       <div>
         <a href="/#operadoras"${current === 'operators' ? ' aria-current="page"' : ''}>Operadoras</a>
         <a href="/conteudo/"${current === 'content' ? ' aria-current="page"' : ''}>Conteúdos</a>
-        <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Testar meu perfil de rede grátis →</a>
+        <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
       </div>
     </nav>`;
 }
@@ -218,10 +218,10 @@ ${noindex ? '    <meta name="robots" content="noindex, follow" />\n' : ''}    <m
     <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
     <meta name="theme-color" content="#103F3B" />
     <link rel="stylesheet" href="/seo-fallback-hirayama.css" />
-    <link rel="stylesheet" href="/lead-flow.css" />
+    <link rel="stylesheet" href="/lead-flow.css?v=popup-v1" />
     <link rel="stylesheet" href="/operator-experience.css" />
     <link rel="stylesheet" href="/profile-cta.css" />
-    <script type="module" src="/lead-flow.js?v=3-perguntas"></script>
+    <script type="module" src="/lead-flow.js?v=popup-v1"></script>
 ${structuredData.map((item) => `    <script type="application/ld+json">${safeJson(item)}</script>`).join('\n')}
   </head>`;
 }
@@ -279,7 +279,7 @@ ${editorialNav('content')}
             <p class="seo-fallback__eyebrow">Conteúdo sobre benefícios corporativos</p>
             <h1>Consultoria em <span>Cartões</span></h1>
             <p class="seo-fallback__lead">Artigos e materiais para empresas que querem comparar VR, Flash, Caju, iFood, ValeCard, Pluxee e outras soluções de benefícios corporativos com mais clareza.</p>
-            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Testar meu perfil de rede grátis →</a>
+            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
           </div>
         </header>
 
@@ -460,7 +460,7 @@ ${editorialNav('content')}
           </div>
           <div class="article-landing__hero-actions">
             <a href="#decisao">Explorar a análise</a>
-            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Testar meu perfil de rede grátis →</a>
+            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
           </div>
         </div>
         </header>
@@ -524,7 +524,7 @@ ${editorialNav('content')}
             <h2>Critérios claros transformam proposta comercial em decisão empresarial.</h2>
             <p>A Consultoria VR reúne rede, operação, governança e custo total para apoiar a decisão de RH, financeiro e liderança.</p>
           </div>
-          <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Testar meu perfil de rede grátis <span>→</span></a>
+          <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis <span>→</span></a>
         </section>
 
         ${content.faq.length ? `<section class="article-landing__faq" id="faq">
@@ -651,7 +651,7 @@ ${editorialNav('operators')}
             <p class="operator-hero-lead">${escapeHtml(guide.lead)}</p>
             <p>${operatorText(guide.campaign.pitch)}</p>
             ${operator.slug === "ticket-beneficios" || operator.slug === "ifood-beneficios" ? '<p><a href="/conteudo/implantacao-cartao-beneficios-checklist-retrabalho/">Primeira contratação? Veja como comparar a implantação de VA e VR.</a></p>' : ""}
-            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Testar meu perfil de rede grátis →</a>
+            <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
             <a class="operator-hero-explore" href="/contato/?operadora=${encodeURIComponent(operatorFormName(operator))}">Analisar para minha empresa →</a>
             <a class="operator-hero-explore" href="#produtos">Explorar as soluções <span aria-hidden="true">↓</span></a>
           </div>
@@ -741,7 +741,7 @@ ${editorialNav('operators')}
         <h2 data-viewport-reveal>Faz sentido para a sua empresa?</h2>
         <p data-viewport-reveal>${operatorText(operator.fit)}</p>
         ${guide.campaign.closing.map(paragraph => `<p data-viewport-reveal>${operatorText(paragraph)}</p>`).join('\n        ')}
-        <div class="operator-fit-actions"><a class="operator-page__button" href="/contato/?operadora=${encodeURIComponent(operatorFormName(operator))}">Solicitar uma análise de ${escapeHtml(operatorFormName(operator))}</a><a href="/quiz-rede-aberta-ou-fechada/">Descobrir meu perfil de rede antes do contato →</a></div>
+        <div class="operator-fit-actions"><a class="operator-page__button" href="/contato/?operadora=${encodeURIComponent(operatorFormName(operator))}">Solicitar uma análise de ${escapeHtml(operatorFormName(operator))}</a><a href="/quiz-rede-aberta-ou-fechada/">Solicitar análise de benefícios →</a></div>
         <a href="/conteudo/como-escolher-cartao-beneficios-corporativos/">Veja como estruturar a comparação completa <span>→</span></a>
       </section>
 
@@ -865,7 +865,7 @@ export async function buildSite() {
   await copyPublishedAssets(posts);
   await removeUnpublishedRoutes(now);
   const homeTemplate = await fs.readFile(path.join(projectDir, 'tools', 'home.html'), 'utf8');
-  await fs.writeFile(path.join(projectDir, 'index.html'), homeTemplate.replace('{{CONTACT_FORM}}', contactForm('diagnostic-form')).replace('{{ADVISOR_SECTION}}', advisorSection()).replace('{{SITE_FOOTER}}', siteFooter), 'utf8');
+  await fs.writeFile(path.join(projectDir, 'index.html'), homeTemplate.replace('{{ADVISOR_SECTION}}', advisorSection()).replace('{{SITE_FOOTER}}', siteFooter), 'utf8');
   const leadPages = renderLeadPages({ head, nav: editorialNav, bodyTag: googleTagManagerBody, siteUrl });
   for (const [route, html] of Object.entries(leadPages)) await writeRoute(route, html);
   await fs.writeFile(path.join(projectDir, 'conteudo', 'index.html'), renderBlogIndex(posts), 'utf8');

@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import { validCnpj, maskCnpj, validCorporateEmail, validPhone, quizQuestions, quizResult, diagnosticQuestions, diagnosticResult, answerLabels } from '../lead-core.mjs';
 
 test('contact authorization starts checked and remains an editable required checkbox', async () => {
-  for (const file of ['index.html', 'contato/index.html', 'tools/lead-pages.mjs']) {
+  for (const file of ['lead-form.mjs', 'contato/index.html', 'ja-tenho-cartao/index.html', 'quiz-rede-aberta-ou-fechada/index.html']) {
     const html = await fs.readFile(new URL(`../${file}`, import.meta.url), 'utf8');
     const input = html.match(/<input[^>]*name="consent"[^>]*>/)?.[0];
     assert.ok(input, file);
@@ -88,15 +88,14 @@ test('generated pages retain static SEO, qualified contact and no future article
   const root = new URL('../', import.meta.url);
   const home = await fs.readFile(new URL('index.html', root), 'utf8');
   assert.match(home, /<h1 id="hero-title">Vale-Refeição, Vale-Alimentação .*e benefícios flexíveis com .*<em>estratégia e segurança\.<\/em><\/h1>/);
-  assert.match(home, /Analisar o perfil da empresa/);
+  assert.match(home, /Solicitar análise de benefícios/);
   assert.doesNotMatch(home, /Informe seus dados ao final para acessar o resultado/);
   const sitemap = await fs.readFile(new URL('sitemap.xml', root), 'utf8');
   const contact = await fs.readFile(new URL('contato/index.html', root), 'utf8');
-  const phonePattern = contact.match(/name="phone"[^>]*pattern="([^"]+)"/)[1];
-  const nativePhone = new RegExp(`^(?:${phonePattern})$`, 'v');
-  assert.ok(nativePhone.test('(11) 99999-1234'));
-  assert.ok(nativePhone.test('11999991234'));
-  assert.ok(!nativePhone.test('not-a-phone'));
+  assert.match(contact, /name="email" type="email"[^>]*required/);
+  assert.match(contact, /name="phone" type="tel"[^>]*required/);
+  assert.match(contact, /name="operator" required>.*<option>Sim<\/option><option>Não<\/option>/);
+  assert.doesNotMatch(home, /data-lead-form|data-wizard/);
   for (const route of ['contato', 'ja-tenho-cartao', 'quiz-rede-aberta-ou-fechada', 'politica-de-privacidade']) {
     const html = await fs.readFile(new URL(`${route}/index.html`, root), 'utf8');
     assert.match(html, /<h1>/);
@@ -111,12 +110,13 @@ test('generated pages retain static SEO, qualified contact and no future article
   assert.match(thanks, /noindex, follow/);
   assert.match(thanks, /wa\.link\/3gwhbl/);
   assert.ok(!sitemap.includes('/obrigado/'));
-  for (const [route, kind] of [['quiz-rede-aberta-ou-fechada', 'quiz'], ['ja-tenho-cartao', 'diagnostic']]) {
+  for (const route of ['quiz-rede-aberta-ou-fechada', 'ja-tenho-cartao', 'contato']) {
     const html = await fs.readFile(new URL(`${route}/index.html`, root), 'utf8');
-    assert.doesNotMatch(html, /wizard-capture|data-lead-result|Enviar e ver meu resultado/);
-    assert.match(html, /resultado imediato, sem cadastro obrigatório/);
-    assert.match(html, /class="wizard-result" hidden/);
-    assert.doesNotMatch(html, /sem CNPJ nesta etapa/);
+    const form = html.match(/<form[^>]*data-lead-form[\s\S]*?<\/form>/)?.[0];
+    assert.ok(form, route);
+    assert.doesNotMatch(html, /data-wizard|wizard-result|cerca de 3 minutos/);
+    assert.deepEqual([...form.matchAll(/name="([^"]+)"[^>]*required/g)].map(match => match[1]), ['name','company','email','phone','employees','operator','consent']);
+    assert.equal((form.match(/name="interests"/g) || []).length, 5);
   }
   const operators = JSON.parse(await fs.readFile(new URL('content/operators.json', root)));
   const guides = JSON.parse(await fs.readFile(new URL('content/operator-guides.json', root)));
