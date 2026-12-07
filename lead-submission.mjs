@@ -51,8 +51,9 @@ export function createLeadSender(formId, request = fetch) {
       headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
       body: JSON.stringify({ formId: hubFormId, submissionId: attempt.id, fields }),
     });
-    if (!response.ok || (await response.json().catch(() => null))?.accepted !== true) {
-      throw new Error('Envio não confirmado no Hub');
+    const result = await response.json().catch(() => null);
+    if (!response.ok || result?.accepted !== true) {
+      throw new Error('Envio não confirmado', { cause: result?.error });
     }
     attempt = undefined;
   };

@@ -1,5 +1,5 @@
 import { contactForm } from './lead-form.mjs?v=popup-v2';
-import { CAMPAIGN_KEYS, createLeadSender, deliveryContext } from './lead-submission.mjs';
+import { CAMPAIGN_KEYS, createLeadSender, deliveryContext } from './lead-submission.mjs?v=validacao-v1';
 import './site-motion.js';
 
 const track = (event, parameters = {}) => {
@@ -58,8 +58,10 @@ function setupForm(form) {
       write('submitted', { at: Date.now(), metadata });
       form.reset();
       location.assign('/obrigado/');
-    } catch {
-      status.textContent = 'Não foi possível confirmar o envio. Seus dados foram mantidos. Tente novamente.';
+    } catch (error) {
+      status.textContent = ['incomplete_consultoria_vr', 'incomplete_diagnostic'].includes(error?.cause)
+        ? 'Confira os dados de contato e da empresa e marque pelo menos uma solução antes de reenviar.'
+        : 'Não foi possível confirmar o envio. Seus dados foram mantidos. Tente novamente.';
       track('contact_submit_error', { form_id: form.id });
     } finally {
       button.disabled = false;

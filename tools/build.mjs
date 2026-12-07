@@ -221,7 +221,7 @@ ${noindex ? '    <meta name="robots" content="noindex, follow" />\n' : ''}    <m
     <link rel="stylesheet" href="/lead-flow.css?v=popup-v2" />
     <link rel="stylesheet" href="/operator-experience.css" />
     <link rel="stylesheet" href="/profile-cta.css" />
-    <script type="module" src="/lead-flow.js?v=popup-v2"></script>
+    <script type="module" src="/lead-flow.js?v=validacao-v1"></script>
 ${structuredData.map((item) => `    <script type="application/ld+json">${safeJson(item)}</script>`).join('\n')}
   </head>`;
 }
