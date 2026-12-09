@@ -1,5 +1,99 @@
 [
   {
+    "slug": "permissoes-portal-cartao-beneficios-rh-financeiro",
+    "title": "Quem deve ter acesso ao portal do cartão de benefícios?",
+    "seoTitle": "Portal do cartão de benefícios: permissões para RH e financeiro",
+    "description": "Defina quem pode cadastrar pessoas, preparar cargas e aprovar pagamentos no portal do cartão de benefícios. Veja o que testar antes de contratar.",
+    "category": "Operação de RH",
+    "shortTitle": "Permissões no portal de benefícios",
+    "readTime": 5,
+    "openingTitle": "O portal precisa acompanhar a divisão de responsabilidades da empresa.",
+    "intro": [
+      "Em um cenário fictício, a analista do RH entra de férias na semana da carga. A substituta precisa cadastrar duas admissões e, para ganhar tempo, recebe o mesmo perfil da titular. Com esse acesso, ela também pode liberar um pedido, alterar usuários e exportar a base inteira. A substituição resolveu uma tarefa e abriu três permissões que ela não precisava usar.",
+      "A melhor maneira de avaliar o portal do cartão é pedir que a operadora demonstre o caminho de cada papel: quem prepara a carga, quem aprova, quem confere e quem administra contas. Essa definição ajuda o RH a manter a rotina funcionando quando alguém muda de função, se ausenta ou deixa a empresa."
+    ],
+    "sections": [
+      {
+        "heading": "Desenhe os papéis antes de criar os usuários",
+        "paragraphs": [
+          "Comece pelo trabalho de cada pessoa. O RH costuma precisar manter o cadastro, conferir elegibilidade e preparar o pedido. O financeiro pode precisar validar o valor e acompanhar o pagamento. Uma pessoa que audita o mês pode precisar apenas consultar os registros. Escreva essas necessidades antes de escolher os perfis que a ferramenta oferece.",
+          "Mapeie também quem precisa atuar por unidade ou empresa. O responsável de uma filial pode precisar conferir os registros daquela operação, enquanto a equipe central analisa o total consolidado. Pergunte se o portal separa esses escopos e como exibe relatórios. Se um único perfil abre tudo, avalie com a equipe se existe um controle alternativo que funcione na prática.",
+          "O guia da ANPD para agentes de pequeno porte reúne recomendações sobre autenticação, autorização e auditoria. Uma ideia prática do documento é restringir as permissões às atividades que a pessoa realmente executa. Esse princípio é um bom ponto de partida para desenhar perfis."
+        ],
+        "links": [
+          {
+            "label": "ANPD: guia de segurança da informação para agentes de pequeno porte",
+            "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-vf.pdf/@@download/file#page=11"
+          }
+        ]
+      },
+      {
+        "heading": "Teste a separação entre preparar e aprovar",
+        "paragraphs": [
+          "Durante a demonstração, peça uma simulação com dados fictícios. O perfil do RH prepara um pedido. O perfil do financeiro confere e libera. Em seguida, o RH corrige um valor. Veja se o sistema deixa claro que o pedido mudou, se existe uma nova etapa de aprovação e como fica o registro da versão anterior.",
+          "A mesma simulação serve para avaliar as permissões de exportação. Quem só precisa conciliar o valor total consegue baixar um relatório agregado? Quem acompanha uma unidade recebe apenas seus registros? Descubra de quais relatórios a equipe depende para concluir a tarefa, sem dar acesso amplo por conveniência."
+        ]
+      },
+      {
+        "heading": "Prepare a cobertura de férias e mudanças de função",
+        "paragraphs": [
+          "Designe um substituto para cada papel crítico antes do período de ausência. Se o portal permitir, peça acesso temporário e defina quem confirma a retirada no retorno. Prefira contas individuais e ative as proteções de autenticação oferecidas pela operadora, conforme a política interna.",
+          "Combine quem comunica uma transferência ou um desligamento, quem retira a permissão e quem confere se o perfil antigo deixou de aparecer. Na revisão mensal, compare os usuários ativos com os responsáveis da operação. Inclua os perfis de administração, que conseguem liberar novos acessos ou ajustar limites."
+        ]
+      },
+      {
+        "heading": "Compare as operadoras em um cenário realista",
+        "paragraphs": [
+          "Leve a mesma simulação a todas as operadoras. A equipe precisa preparar um pedido, trocar um valor, aprovar com outro perfil e conferir o registro sem depender de um chamado. Acrescente uma ausência programada e uma troca de responsável. Anote o que a ferramenta resolve, o que depende do suporte e o que ficará com o time.",
+          "A escolha fica mais clara quando você consegue apontar a tarefa que exige uma adaptação, o risco dessa adaptação e quem vai cuidar dela. Se houver dúvida entre duas propostas, leve o fluxo de aprovação, os relatórios necessários e as restrições por unidade para a conversa com a Consultoria VR."
+        ],
+        "links": [
+          {
+            "label": "Comparar operadoras de vale-alimentação e refeição",
+            "url": "/conteudo/comparativo-vr-flash-caju-pluxee/"
+          },
+          {
+            "label": "Solicitar uma análise da operação",
+            "url": "/contato/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Financeiro precisa do mesmo acesso que o RH?",
+        "answer": "Depende das tarefas. Um aprovador pode precisar ver o valor e a origem do pedido, sem permissão para cadastrar pessoas, alterar o pedido ou administrar outros usuários."
+      },
+      {
+        "question": "Como testar as permissões durante uma demonstração?",
+        "answer": "Use perfis distintos e dados fictícios para criar, corrigir, aprovar e consultar o mesmo pedido. Confira o que cada perfil consegue ver, exportar e alterar."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ANPD: Guia Orientativo sobre Segurança da Informação para Agentes de Tratamento de Pequeno Porte",
+        "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-vf.pdf/@@download/file#page=11"
+      }
+    ],
+    "keywords": [
+      "permissões no portal de benefícios",
+      "acesso no cartão de benefícios",
+      "controle de acesso RH",
+      "aprovação de carga VA VR",
+      "portal da operadora de benefícios"
+    ],
+    "hashtags": [
+      "#RH",
+      "#BeneficiosCorporativos",
+      "#Governanca"
+    ],
+    "imageAlt": "Duas pessoas seguram cartões sem marca diante de um notebook em uma sala de reunião; imagem ilustrativa gerada por IA",
+    "image": "/assets/blog/editorial/permissoes-portal-cartao-beneficios-rh-financeiro.webp",
+    "status": "published",
+    "publishAt": "2026-12-09T12:01:19.178Z",
+    "publishedAt": "2026-12-09T12:01:19.178Z"
+  },
+  {
     "slug": "valor-va-vr-2027-realidade-cada-cidade",
     "title": "Quanto oferecer de VA e VR em 2027? Comece pela realidade de cada cidade",
     "description": "Compare localidades, rotina e política da empresa antes de definir VA e VR. Um guia para preparar a análise sem confundir referências com valores obrigatórios.",
