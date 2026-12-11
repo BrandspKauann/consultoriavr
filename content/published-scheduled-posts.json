@@ -1,6 +1,81 @@
 [
   {
     "status": "published",
+    "publishAt": "2026-12-10T15:00:00.000Z",
+    "title": "Conciliação de benefícios corporativos: como comparar carga, fatura e folha",
+    "shortTitle": "Conciliação de benefícios",
+    "slug": "conciliacao-beneficios-corporativos-carga-fatura-folha",
+    "category": "Financeiro e RH",
+    "description": "Entenda como conciliar cargas, faturas e folha para localizar divergências na gestão de benefícios corporativos.",
+    "keywords": [
+      "conciliação de benefícios corporativos",
+      "fatura cartão benefícios",
+      "carga de benefícios",
+      "folha de pagamento",
+      "financeiro e RH"
+    ],
+    "hashtags": [
+      "#Conciliacao",
+      "#FinanceiroERH",
+      "#GestaoDeBeneficios",
+      "#FolhaDePagamento",
+      "#ConsultoriaVR"
+    ],
+    "readTime": 7,
+    "image": "scheduled-09.png",
+    "imageAlt": "Planilha de conciliação entre carga, fatura e folha de benefícios",
+    "imagePrompt": "Imagem editorial sobre conciliação de benefícios, sem texto, sem marcas reais e com paleta Hirayama.",
+    "intro": [
+      "Carga, fatura e folha representam momentos diferentes da operação. Quando não são comparadas com uma chave comum, divergências aparecem tarde e exigem investigação manual.",
+      "A conciliação cria uma rotina de verificação antes do fechamento e registra como diferenças serão tratadas."
+    ],
+    "sections": [
+      {
+        "heading": "Por que este tema importa",
+        "paragraphs": [
+          "O ponto de partida é definir identificadores consistentes, como matrícula e competência. Depois, a empresa compara elegibilidade, valor previsto, valor carregado e valor faturado.",
+          "A análise também precisa considerar ajustes retroativos, estornos, admissões fora do corte e desligamentos processados em datas distintas."
+        ]
+      },
+      {
+        "heading": "Riscos que merecem atenção",
+        "paragraphs": [
+          "Somar valores totais pode esconder divergências individuais que se compensam. A fatura pode fechar no total e ainda conter colaboradores ou valores incorretos.",
+          "Outro risco é corrigir sem registrar causa. Sem histórico, o mesmo tipo de diferença volta a aparecer no mês seguinte."
+        ]
+      },
+      {
+        "heading": "Checklist para o RH",
+        "bullets": [
+          "Usar competência e matrícula como chaves de comparação.",
+          "Separar carga regular, ajuste e estorno.",
+          "Comparar previsto, processado e faturado por colaborador.",
+          "Classificar causas e responsáveis pelas diferenças.",
+          "Registrar aprovação antes do pagamento da fatura."
+        ]
+      },
+      {
+        "heading": "Como conduzir a decisão",
+        "paragraphs": [
+          "O fornecedor deve ser avaliado também pela qualidade dos arquivos, relatórios e retornos disponíveis para conciliação. O formato precisa conversar com a maturidade da empresa.",
+          "Não existe uma ferramenta única adequada a todos os portes. O processo deve ser proporcional ao volume, mantendo rastreabilidade suficiente."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Conciliação pode ser feita apenas pelo total da fatura?",
+        "answer": "O total ajuda, mas a conferência por colaborador e tipo de movimento identifica diferenças que podem se compensar no valor agregado."
+      },
+      {
+        "question": "Quem deve aprovar a conciliação?",
+        "answer": "A responsabilidade varia, mas RH e financeiro precisam ter papéis definidos e evidência da validação antes do pagamento."
+      }
+    ],
+    "publishedAt": "2026-12-11T07:32:06.251Z"
+  },
+  {
+    "status": "published",
     "publishAt": "2026-12-03T15:00:00.000Z",
     "title": "Admissão e desligamento no cartão de benefícios: controles para evitar divergências",
     "shortTitle": "Admissão e desligamento",

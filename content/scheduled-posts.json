@@ -1206,7 +1206,7 @@
     "publishedAt": "2026-12-04T08:43:19.800Z"
   },
   {
-    "status": "scheduled",
+    "status": "published",
     "publishAt": "2026-12-10T15:00:00.000Z",
     "title": "Conciliação de benefícios corporativos: como comparar carga, fatura e folha",
     "shortTitle": "Conciliação de benefícios",
@@ -1277,7 +1277,8 @@
         "question": "Quem deve aprovar a conciliação?",
         "answer": "A responsabilidade varia, mas RH e financeiro precisam ter papéis definidos e evidência da validação antes do pagamento."
       }
-    ]
+    ],
+    "publishedAt": "2026-12-11T07:32:06.251Z"
   },
   {
     "status": "scheduled",
