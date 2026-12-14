@@ -1,3 +1,4 @@
+import { applySearch } from './apply-search.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -880,6 +881,7 @@ export async function buildSite() {
     await fs.writeFile(path.join(projectDir, 'assets', 'matriz-cartoes-rh.csv'), renderComparisonWorksheet(comparisonMatrix), 'utf8');
   }
   await fs.writeFile(path.join(projectDir, 'sitemap.xml'), renderSitemap(posts, operators), 'utf8');
+  applySearch(projectDir);
   console.log(`Build completed with ${posts.length} visible posts (${publishedScheduled.length} scheduled published, ${editorial.length} editorial) and ${operators.length} operator pages.`);
 }
 

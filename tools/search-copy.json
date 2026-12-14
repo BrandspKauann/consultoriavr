@@ -1,0 +1,170 @@
+{
+  "/": {
+    "title": "Vale-alimentação e refeição | Compare cartões para empresas",
+    "description": "Vai contratar ou trocar o cartão da equipe? Compare aceitação, suporte e implantação de VA e VR. Peça uma análise para o seu RH.",
+    "heading": "Qual cartão de VA e VR <em>atende sua equipe?</em>"
+  },
+  "/conteudo": {
+    "title": "Cartões de benefícios: guias para o RH",
+    "description": "Consulte comparativos de operadoras, implantação e gestão de saldos para orientar a escolha de VA e VR.",
+    "heading": "Guias de VA e VR para empresas"
+  },
+  "/contato/": {
+    "title": "Contato da Consultoria VR | Análise para empresas",
+    "description": "Informe o tamanho da equipe e a solução de interesse para conversar sobre contratação ou troca de operadora.",
+    "heading": "Fale sobre os benefícios da sua empresa"
+  },
+  "/ja-tenho-cartao/": {
+    "title": "Troca de cartão de benefícios: avalie a operadora atual",
+    "description": "Reúna as principais recusas, dificuldades de suporte e custos da operação para comparar alternativas.",
+    "heading": "Vale trocar o cartão da equipe?"
+  },
+  "/quiz-rede-aberta-ou-fechada/": {
+    "title": "Diagnóstico de VA e VR | Rede aberta ou fechada?",
+    "description": "Conte como a equipe usa o benefício e quais problemas o RH precisa resolver ao comparar redes de aceitação.",
+    "heading": "Peça uma análise de VA e VR"
+  },
+  "/operadoras/ticket-beneficios/": {
+    "title": "Ticket para empresas: compare Alimentação, Restaurante e Flex",
+    "description": "Sua empresa avalia a Ticket? Verifique a aceitação perto das unidades, o processo de implantação e o suporte ao RH antes da proposta.",
+    "heading": "Ticket para empresas: qual modalidade avaliar?"
+  },
+  "/operadoras/vr-beneficios/": {
+    "title": "VR Benefícios para empresas: como avaliar a proposta",
+    "description": "Compare a rede de mercados e restaurantes com os locais de trabalho. Confira prazos de carga e atendimento ao RH antes de contratar.",
+    "heading": "VR Benefícios para sua empresa"
+  },
+  "/operadoras/flash-beneficios/": {
+    "title": "Flash Benefícios para empresas: rede, custos e implantação",
+    "description": "Vai contratar a Flash? Confira categorias, aceitação e suporte. Solicite uma comparação com outras operadoras para o perfil da sua equipe.",
+    "heading": "Flash Benefícios vale a pena para sua empresa?"
+  },
+  "/operadoras/caju-beneficios/": {
+    "title": "Caju Benefícios para empresas: categorias e aceitação",
+    "description": "Avalie as categorias que o RH precisa administrar, os estabelecimentos usados pela equipe e o processo de migração.",
+    "heading": "Caju Benefícios atende sua operação?"
+  },
+  "/operadoras/ifood-beneficios/": {
+    "title": "iFood Benefícios para empresas: delivery e rede local",
+    "description": "Compare o uso em restaurantes, mercados e delivery na rotina da equipe antes de solicitar uma proposta de iFood Benefícios.",
+    "heading": "iFood Benefícios para equipes presenciais e híbridas"
+  },
+  "/operadoras/valecard/": {
+    "title": "ValeCard para empresas: como testar a rede de aceitação",
+    "description": "Mapeie mercados e restaurantes por unidade e confirme as condições de atendimento ao RH antes de contratar a ValeCard.",
+    "heading": "ValeCard nas regiões da sua empresa"
+  },
+  "/operadoras/pluxee-beneficios/": {
+    "title": "Pluxee para empresas: como comparar VA e VR",
+    "description": "Confira os pontos de aceitação por turno e os canais de suporte antes de avaliar uma proposta da Pluxee para sua empresa.",
+    "heading": "Pluxee Alimentação e Refeição para empresas"
+  },
+  "/conteudo/conciliacao-beneficios-corporativos-carga-fatura-folha/": {
+    "title": "Conciliação de VA e VR: carga, fatura e folha",
+    "description": "Cruze o valor solicitado com o crédito realizado e a fatura para investigar diferenças no fechamento do mês."
+  },
+  "/conteudo/permissoes-portal-cartao-beneficios-rh-financeiro/": {
+    "title": "Portal de benefícios: como distribuir acessos no RH",
+    "description": "Separe as funções de cadastro, aprovação e conferência para organizar o acesso da equipe ao portal."
+  },
+  "/conteudo/admissao-desligamento-cartao-beneficios-controles/": {
+    "title": "Admissão e desligamento: como conferir cargas de VA e VR",
+    "description": "Compare as datas de movimentação de pessoal com o calendário de pedidos para identificar créditos fora do período."
+  },
+  "/conteudo/vale-refeicao-turno-noturno-como-testar-rede/": {
+    "title": "VR no turno da noite: onde a equipe consegue comer?",
+    "description": "Antes de contratar, confira horários e estabelecimentos que aceitam o cartão perto da operação noturna."
+  },
+  "/conteudo/beneficios-corporativos-varias-unidades-padronizar/": {
+    "title": "VA e VR em várias filiais: como escolher uma operadora",
+    "description": "Teste a mesma proposta em cidades distintas e identifique as unidades com menor oferta local."
+  },
+  "/conteudo/rede-credenciada-por-cep-testar-aceitacao-cartao/": {
+    "title": "Como verificar a rede do cartão por CEP antes de contratar",
+    "description": "Use os CEPs das unidades para conferir os locais frequentados pelos funcionários e validar a aceitação."
+  },
+  "/conteudo/valor-va-vr-2027-realidade-cada-cidade/": {
+    "title": "Valor de VA e VR em 2027: como estimar por cidade",
+    "description": "Compare o preço das refeições perto de cada unidade e o orçamento disponível para planejar os créditos."
+  },
+  "/conteudo/vale-alimentacao-refeicao-ferias-recesso-rh/": {
+    "title": "VA e VR nas férias: como organizar o recesso no RH",
+    "description": "Antecipe datas de fechamento e confira as regras aplicáveis à equipe antes de enviar o pedido de benefícios."
+  },
+  "/conteudo/sla-operadora-beneficios-como-avaliar-suporte/": {
+    "title": "SLA do cartão de benefícios: o que negociar com a operadora",
+    "description": "Compare prazos de resposta e solução para ocorrências que deixam o funcionário sem acesso ao saldo."
+  },
+  "/conteudo/indicadores-beneficios-corporativos-alem-valor-carregado/": {
+    "title": "Indicadores de VA e VR: o que medir após a contratação",
+    "description": "Acompanhe recusas, solicitações e tempo de atendimento para avaliar o serviço prestado pela operadora."
+  },
+  "/conteudo/vale-refeicao-delivery-criterios-contratacao-rh/": {
+    "title": "Vale-refeição no delivery: como conferir a aceitação",
+    "description": "Verifique os canais de pagamento e restaurantes usados pela equipe antes de incluir o delivery na comparação."
+  },
+  "/conteudo/auditoria-beneficios-corporativos-dados-antes-renovacao/": {
+    "title": "Renovação do cartão de benefícios: como auditar os dados",
+    "description": "Reúna divergências de carga, chamados e custos operacionais para renegociar com a operadora."
+  },
+  "/conteudo/novo-pat-aceitacao-cartao-proposta-novembro-2026/": {
+    "title": "PAT e rede de aceitação: como revisar o contrato do cartão",
+    "description": "Compare a rede informada com a experiência da equipe e leve as divergências para a próxima renovação."
+  },
+  "/conteudo/migracao-operadora-beneficios-como-comunicar-sem-ruido/": {
+    "title": "Troca de operadora de VA e VR: como avisar a equipe",
+    "description": "Explique datas de crédito, canais de apoio e uso dos cartões durante a mudança de fornecedor."
+  },
+  "/conteudo/experiencia-colaborador-beneficios-reduzir-chamados-reclamacoes/": {
+    "title": "Muitas reclamações sobre o cartão? Como achar a causa",
+    "description": "Agrupe os chamados por unidade e motivo antes de decidir entre ajustar a comunicação ou rever a operadora."
+  },
+  "/conteudo/vale-alimentacao-recusado-credito-ou-voucher-guia-rh/": {
+    "title": "Vale-alimentação recusado: crédito ou voucher? Guia do RH",
+    "description": "Oriente o colaborador a conferir o tipo de transação e registre os casos recorrentes para a operadora investigar."
+  },
+  "/conteudo/custo-invisivel-beneficios-taxa-menor-retrabalho-rh/": {
+    "title": "Taxa do cartão de benefícios: como comparar o custo real",
+    "description": "Inclua o tempo do RH com correções, recusas e pedidos manuais ao comparar propostas de VA e VR."
+  },
+  "/conteudo/rede-credenciada-como-avaliar-aceitacao-cartao-beneficios/": {
+    "title": "Como avaliar a aceitação do cartão antes de fechar",
+    "description": "Compare os locais onde os colaboradores compram com a rede de estabelecimentos apresentada na negociação."
+  },
+  "/conteudo/gestao-beneficios-empresas-em-crescimento-apoio-consultivo/": {
+    "title": "Mais contratações na empresa: quando rever os benefícios?",
+    "description": "Veja quais tarefas deixam de funcionar com o aumento da equipe e quando buscar apoio para a operação."
+  },
+  "/conteudo/implantacao-cartao-beneficios-checklist-retrabalho/": {
+    "title": "Primeiro cartão de VA e VR: como planejar a implantação",
+    "description": "Combine cadastro, entrega dos cartões e primeira carga com a operadora antes de anunciar o benefício."
+  },
+  "/conteudo/vale-refeicao-ou-beneficio-flexivel-como-decidir/": {
+    "title": "Vale-refeição ou cartão flexível para sua equipe?",
+    "description": "Compare perfis de uso e o trabalho de administrar categorias antes de mudar a política da empresa."
+  },
+  "/conteudo/pat-vale-alimentacao-cuidados-politica-beneficios/": {
+    "title": "PAT e vale-alimentação: o que revisar na política interna",
+    "description": "Reúna regras de uso, responsabilidades e dúvidas para validar com os responsáveis pela política de alimentação."
+  },
+  "/conteudo/cartao-beneficios-corporativos-o-que-rh-deve-avaliar/": {
+    "title": "Trocar o cartão de benefícios? Critérios para o RH",
+    "description": "Identifique o problema da operação atual e avalie se outra operadora resolveria as reclamações recorrentes."
+  },
+  "/conteudo/comparar-vr-flash-caju-ifood-valecard-pluxee/": {
+    "title": "Compare 6 cartões de benefícios para empresas | VA e VR",
+    "description": "Compare VR, Flash, Caju, iFood, ValeCard e Pluxee por rede, implantação e suporte. Leve as prioridades do RH para uma análise."
+  },
+  "/conteudo/como-escolher-cartao-beneficios-corporativos/": {
+    "title": "Cartão de benefícios: como evitar retrabalho na implantação",
+    "description": "Confira cadastros, fluxos de aprovação e suporte ao usuário antes de escolher o fornecedor."
+  },
+  "/conteudo/pat-e-gestao-de-beneficios-corporativos/": {
+    "title": "Implantação de benefícios no PAT: o que validar primeiro",
+    "description": "Alinhe o desenho da operação com as áreas responsáveis antes de implantar ou migrar o benefício."
+  },
+  "/conteudo/comparativo-vr-flash-caju-pluxee/": {
+    "title": "VR, Flash, Caju ou Pluxee? Compare para equipes por turno",
+    "description": "Avalie quatro operadoras pela rotina de unidades com horários diferentes, demanda de suporte e rede de alimentação."
+  }
+}
