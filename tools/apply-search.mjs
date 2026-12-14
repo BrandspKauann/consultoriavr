@@ -39,7 +39,7 @@ export function applySearch(root) {
     const loc=block.match(/<loc>(.*?)<\/loc>/)?.[1];
     if(!loc || !copy[decodeURI(new URL(loc).pathname)]) return block;
     const stamp='<lastmod>2026-12-14</lastmod>';
-    return block.includes('<lastmod>')?block.replace(/<lastmod>([^<]+)<\/lastmod>/, (old,d)=>d.slice(0,10)>'2026-12-14'?old:stamp):block.replace('</loc>','</loc>'+stamp);
+    return block.includes('<lastmod>')?block.replace(/<lastmod>([^<]+)<\/lastmod>/, (old,d)=>d.slice(0,10)>'2026-12-14' && !d.startsWith('2030-01-01')?old:stamp):block.replace('</loc>','</loc>'+stamp);
   });
   fs.writeFileSync(sitemap,xml);
 }
