@@ -52,6 +52,7 @@ function setupForm(form) {
     try {
       const priorReferrer = fresh('referrer')?.domain;
       await sendLead(new FormData(form), deliveryContext(location, priorReferrer ? `https://${priorReferrer}` : document.referrer, fresh('campaign') || {}));
+      globalThis.dispatchEvent?.(new CustomEvent('hirayama:receipt', { detail: 'ok' }));
       const metadata = { form_id: form.id, solution_kind: field('solution_kind').value, employee_range: field('employees').value, operator: field('operator').value };
       track('contact_submit', metadata);
       track('generate_lead', metadata);
@@ -59,6 +60,7 @@ function setupForm(form) {
       form.reset();
       location.assign('/obrigado/');
     } catch (error) {
+      globalThis.dispatchEvent?.(new CustomEvent('hirayama:receipt', { detail: 'error' }));
       status.textContent = ['incomplete_consultoria_vr', 'incomplete_diagnostic'].includes(error?.cause)
         ? 'Confira os dados de contato e da empresa e marque pelo menos uma solução antes de reenviar.'
         : 'Não foi possível confirmar o envio. Seus dados foram mantidos. Tente novamente.';
