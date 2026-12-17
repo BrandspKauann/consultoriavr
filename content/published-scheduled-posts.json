@@ -1,6 +1,81 @@
 [
   {
     "status": "published",
+    "publishAt": "2026-12-17T15:00:00.000Z",
+    "title": "Estorno e saldo residual em benefícios: regras que o RH deve documentar",
+    "shortTitle": "Estorno e saldo residual",
+    "slug": "estorno-saldo-residual-beneficios-regras-rh",
+    "category": "Governança operacional",
+    "description": "Veja quais regras de estorno, saldo residual e desligamento devem ser documentadas na gestão de cartões de benefícios.",
+    "keywords": [
+      "estorno de benefícios",
+      "saldo residual cartão",
+      "desligamento de colaborador",
+      "governança de benefícios",
+      "RH"
+    ],
+    "hashtags": [
+      "#GovernancaDeBeneficios",
+      "#Estorno",
+      "#SaldoResidual",
+      "#RH",
+      "#ConsultoriaVR"
+    ],
+    "readTime": 7,
+    "image": "scheduled-10.png",
+    "imageAlt": "Equipe revisando regras de estorno e saldo residual de benefícios",
+    "imagePrompt": "Imagem editorial sobre estorno e saldo residual, sem texto, sem marcas reais e com paleta Hirayama.",
+    "intro": [
+      "Estornos e saldos residuais geram dúvidas porque envolvem regra contratual, política interna e situação do colaborador. A empresa precisa saber o que pode solicitar e como registrar cada decisão.",
+      "Documentar o fluxo antes de uma ocorrência evita respostas improvisadas e expectativas incompatíveis com o contrato."
+    ],
+    "sections": [
+      {
+        "heading": "Por que este tema importa",
+        "paragraphs": [
+          "A política deve diferenciar carga incorreta, duplicidade, desligamento e ajuste autorizado. Cada caso pode ter prazo, evidência e tratamento próprios.",
+          "O fornecedor precisa explicar como solicitações são abertas, quais informações são exigidas e como o resultado aparece em relatórios ou faturas."
+        ]
+      },
+      {
+        "heading": "Riscos que merecem atenção",
+        "paragraphs": [
+          "Prometer recuperação de saldo sem validar regras pode criar conflito com colaborador e financeiro. O tratamento depende do produto, do contrato e da situação concreta.",
+          "Também há risco quando ajustes são feitos fora do fluxo oficial, sem aprovação ou conciliação posterior."
+        ]
+      },
+      {
+        "heading": "Checklist para o RH",
+        "bullets": [
+          "Mapear tipos de estorno previstos no contrato.",
+          "Definir aprovadores e documentos necessários.",
+          "Registrar protocolo, valor, motivo e competência.",
+          "Acompanhar retorno no saldo ou faturamento.",
+          "Revisar a política com jurídico e contabilidade quando necessário."
+        ]
+      },
+      {
+        "heading": "Como conduzir a decisão",
+        "paragraphs": [
+          "Na comparação de operadoras, a empresa pode solicitar exemplos de relatórios e simular ocorrências. Isso ajuda a avaliar clareza e esforço operacional.",
+          "A decisão deve considerar governança e previsibilidade do processo, sem assumir que todo saldo poderá ser recuperado."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Todo saldo pode ser estornado após desligamento?",
+        "answer": "Não é possível generalizar. O tratamento depende do produto, contrato, regras aplicáveis e circunstâncias da movimentação."
+      },
+      {
+        "question": "Por que registrar cada solicitação?",
+        "answer": "O registro sustenta conciliação, auditoria e aprendizado sobre as causas que geram ajustes recorrentes."
+      }
+    ],
+    "publishedAt": "2026-12-17T19:38:29.357Z"
+  },
+  {
+    "status": "published",
     "publishAt": "2026-12-10T15:00:00.000Z",
     "title": "Conciliação de benefícios corporativos: como comparar carga, fatura e folha",
     "shortTitle": "Conciliação de benefícios",

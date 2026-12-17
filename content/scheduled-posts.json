@@ -1281,7 +1281,7 @@
     "publishedAt": "2026-12-11T07:32:06.251Z"
   },
   {
-    "status": "scheduled",
+    "status": "published",
     "publishAt": "2026-12-17T15:00:00.000Z",
     "title": "Estorno e saldo residual em benefícios: regras que o RH deve documentar",
     "shortTitle": "Estorno e saldo residual",
@@ -1352,7 +1352,8 @@
         "question": "Por que registrar cada solicitação?",
         "answer": "O registro sustenta conciliação, auditoria e aprendizado sobre as causas que geram ajustes recorrentes."
       }
-    ]
+    ],
+    "publishedAt": "2026-12-17T19:38:29.357Z"
   },
   {
     "status": "scheduled",
