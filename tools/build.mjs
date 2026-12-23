@@ -276,7 +276,7 @@ function editorialNav(current = '') {
       <a class="operator-page__brand" href="/">Consultoria<span>VR</span><small class="brand-signature">by Hirayama Corretora &amp; Consultoria</small></a>
       <div>
         <a href="/#operadoras"${current === 'operators' ? ' aria-current="page"' : ''}>Operadoras</a>
-        <a href="/conteudo/"${current === 'content' ? ' aria-current="page"' : ''}>Conteúdos</a>
+        <a href="/conteudo"${current === 'content' ? ' aria-current="page"' : ''}>Conteúdos</a>
         <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis →</a>
       </div>
     </nav>`;
@@ -583,7 +583,7 @@ ${editorialNav('content')}
             <div class="article-landing__breadcrumb">
             <a href="/">Início</a>
             <span>→</span>
-            <a href="/conteudo/">Conteúdo</a>
+            <a href="/conteudo">Conteúdo</a>
             <span>→</span>
             <span>${escapeHtml(post.shortTitle || post.title)}</span>
           </div>
@@ -673,7 +673,7 @@ ${editorialNav('content')}
         <section class="article-landing__related" aria-labelledby="related-title">
           <div class="article-landing__related-heading">
             <div><p class="article-landing__section-label">Próximas decisões</p><h2 id="related-title">Continue pelo assunto que mais pesa hoje.</h2></div>
-            <a href="/conteudo/">Ver biblioteca completa <span>→</span></a>
+            <a href="/conteudo">Ver biblioteca completa <span>→</span></a>
           </div>
           <div class="article-landing__related-grid">
             ${related.map((item) => `<a href="${escapeHtml(routeFor(item))}"><img src="${escapeHtml(imageFor(item))}" alt="${escapeHtml(item.imageAlt || item.title)}" loading="lazy" /><span>${escapeHtml(item.category)}</span><h3>${escapeHtml(item.title)}</h3><strong>Ler análise →</strong></a>`).join('\n            ')}
