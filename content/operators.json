@@ -2,9 +2,9 @@
   {
     "slug": "ticket-beneficios",
     "name": "Ticket Benefícios",
-    "eyebrow": "Alimentação, refeição e rotina do RH",
-    "title": "Ticket Alimentação e Refeição para empresas | Guia para RH",
-    "description": "Compare Ticket Alimentação, Restaurante e Flex para sua empresa. Veja como conferir aceitação, implantação e suporte e baixe a matriz de comparação para RH.",
+    "eyebrow": "Escolha do cartão de alimentação e refeição",
+    "title": "Ticket Benefícios para empresas | Alimentação, Restaurante e Flex",
+    "description": "Compare Ticket Alimentação, Ticket Restaurante e Ticket Flex. Veja qual modalidade atende à política da empresa e baixe a matriz de avaliação para o RH.",
     "keywords": [
       "Ticket Alimentação",
       "Ticket Restaurante",
@@ -16,11 +16,11 @@
     "logo": "/ticket-logo-official.svg",
     "logoAlt": "Logotipo oficial da Ticket",
     "cardClass": "ticket",
-    "summary": "Esta análise é para empresas que estão contratando ou revendo VA e VR. Compare a proposta da Ticket com as necessidades do seu RH. Saldo, senha e desbloqueio devem ser tratados nos canais oficiais da operadora.",
+    "summary": "Peça ao fornecedor que simule um mês de uso. Depois de uma compra no supermercado, quanto a pessoa ainda consegue gastar em refeições? A resposta precisa coincidir com o que o RH pretende comunicar à equipe.",
     "overview": [
-      "No Ticket Alimentação, o foco é a compra de alimentos em estabelecimentos credenciados, como supermercados. No Ticket Restaurante, é a refeição pronta. Antes de pedir uma proposta, identifique se o time faz refeições perto do trabalho, compra alimentos para casa ou precisa das duas modalidades.",
-      "O Ticket Flex reúne alimentação e restaurante em um cartão. Confirme na proposta a modalidade, os saldos, a aceitação e as condições aplicáveis. Flexibilidade precisa ser entendida no produto contratado, sem presumir que qualquer compra será autorizada.",
-      "Leve uma amostra de cidades, bairros e estabelecimentos à demonstração. Depois, simule admissão, crédito mensal, desligamento e segunda via com quem realmente administra o benefício. Esse teste conecta a proposta comercial à rotina do RH."
+      "Separe os locais de compra por finalidade. Para Ticket Alimentação, inclua mercados, padarias e hortifrutis perto de onde as pessoas moram. Para Ticket Restaurante, confira os pontos de refeição que atendem durante os intervalos de trabalho.",
+      "Se o plano for contratar Ticket Flex, consulte esses mesmos endereços para a modalidade combinada. Guarde uma resposta por loja e produto. Onde houver dúvida, peça a confirmação da Ticket antes de apresentar a rede à equipe.",
+      "Com a modalidade definida, simule um pedido para os dois primeiros meses. Inclua uma admissão no segundo mês e confira se o cronograma de emissão acompanha a data de início."
     ],
     "strengths": [
       "Alimentação e Restaurante com finalidades distintas para avaliar conforme o perfil do time.",
@@ -35,7 +35,7 @@
       "Relatórios, permissões e conciliação para RH e financeiro.",
       "Custos completos, canais de atendimento e responsabilidades da implantação."
     ],
-    "fit": "Pode fazer sentido comparar a Ticket quando a empresa quer revisar alimentação e refeição com uma operação documentada. A decisão deve partir do uso do time, não apenas da familiaridade com a marca. Registre os locais testados e os processos demonstrados para comparar propostas em condições equivalentes.",
+    "fit": "Se a prioridade for manter valores separados, solicite a demonstração dos dois saldos e confira o relatório de fechamento. Se a equipe puder decidir quanto gasta em compras e refeições, compare o Flex nas mesmas lojas.",
     "attention": [
       "Não confunda Ticket Alimentação, Restaurante e Flex: compare o produto efetivamente proposto.",
       "Rede nacional não substitui a validação dos locais de uso do seu time.",
@@ -45,6 +45,10 @@
       {
         "question": "Qual a diferença entre Ticket Alimentação e Ticket Restaurante?",
         "answer": "Alimentação é voltado à compra de alimentos em supermercados e outros estabelecimentos credenciados. Restaurante atende refeições prontas. A empresa deve avaliar a modalidade conforme a rotina dos colaboradores e a política de benefícios."
+      },
+      {
+        "question": "O Ticket Flex mantém um valor separado para cada finalidade?",
+        "answer": "A Ticket descreve o Flex com um saldo único para alimentação e refeição na rede credenciada. Se a empresa precisa reservar valores distintos, peça ao fornecedor uma proposta com essa separação e confira a regra na demonstração."
       },
       {
         "question": "Como avaliar a Ticket antes de trocar de cartão?",
@@ -87,9 +91,9 @@
         "url": "https://www.ticket.com.br/contratar-ticket/ticket-flex/"
       }
     ],
-    "checkedAt": "2026-11-21",
-    "heading": "Ticket Alimentação e Refeição para empresas",
-    "updatedAt": "2026-12-01",
+    "checkedAt": "2026-12-23",
+    "heading": "Qual cartão Ticket contratar para a empresa?",
+    "updatedAt": "2026-12-23",
     "appendSiteName": false
   },
   {
@@ -185,11 +189,11 @@
   {
     "slug": "flash-beneficios",
     "name": "Flash Benefícios",
-    "eyebrow": "Experiência digital e categorias de benefício",
-    "title": "Flash Benefícios para empresas: vale a pena para seu RH?",
+    "eyebrow": "Contratação de VA e VR pelo RH",
+    "title": "Flash Benefícios vale a pena? Compare antes de contratar",
     "appendSiteName": false,
-    "heading": "Flash Benefícios para empresas: vale a pena para seu RH?",
-    "description": "Avalie rede de aceitação, categorias, suporte e implantação da Flash. Compare os critérios que importam para sua empresa antes de contratar.",
+    "heading": "Flash Benefícios vale a pena para sua empresa?",
+    "description": "Compare a Flash com o cartão atual da empresa. Veja como o RH pode testar a aceitação de VA e VR, conferir custos e simular o primeiro crédito.",
     "keywords": [
       "Flash Benefícios",
       "cartão Flash",
@@ -201,33 +205,37 @@
     "logo": "/flash-logo-card-03382965.png",
     "logoAlt": "Logotipo da Flash Benefícios",
     "cardClass": "flash",
-    "summary": "A Flash vale a pena quando a rede atende ao seu time, as categorias correspondem à política de benefícios e o suporte e a implantação cabem na rotina do RH. Compare esses quatro critérios antes de contratar; despesas e gestão de pessoas entram na avaliação apenas quando fizerem parte da necessidade da empresa.",
+    "summary": "Se o time já usa outro cartão, leve à reunião um problema que justificaria a troca. Uma compra recusada perto da filial, por exemplo, merece uma confirmação de aceitação naquele endereço e para aquele saldo antes de contar como vantagem da nova proposta.",
     "overview": [
-      "Leve um caso de despesa desde a solicitação até a prestação de contas: limite, aprovação, comprovante, centro de custo e lançamento financeiro. Depois simule o pedido mensal de benefícios. São fluxos relacionados, mas exigem políticas diferentes.",
-      "Defina quais permissões ficam com RH, financeiro e gestores. Também peça uma resposta demonstrável para uma ocorrência de cartão: quem atende, qual o prazo e como o RH acompanha a resolução. O conjunto de módulos só tem valor quando cabe nessa rotina."
+      "Peça duas versões da cotação com o mesmo número de pessoas. Na primeira, inclua apenas vale-alimentação e vale-refeição. Na segunda, acrescente os serviços que a empresa pretende usar, como a gestão de despesas. Pergunte quais cobranças variam com a quantidade de cartões ativos.",
+      "Compare o custo das duas versões com o contrato atual. Se o financeiro pretende manter o sistema de reembolsos, retire da conta qualquer economia que dependeria de cancelar essa licença."
     ],
     "strengths": [
-      "Cartão Visa com categorias de benefícios e regras por saldo.",
-      "Oferta de gestão de despesas, cartão corporativo e prestação de contas.",
-      "Plataforma de gestão de pessoas e recursos de administração, conforme o escopo.",
-      "A página de planos apresenta combinações com TotalPass, Clude e C4Life; confirme o pacote vigente."
+      "Categorias contratadas e saldos que o colaborador vê no aplicativo.",
+      "Canais para o RH corrigir pedidos e acompanhar uma ocorrência.",
+      "Custo de implantação e de emissão de cartões adicionais.",
+      "Gestão de despesas e de pessoas, quando previstas na proposta."
     ],
     "evaluate": [
-      "Categorias habilitadas e regras aplicáveis a cada saldo.",
-      "Aceitação prática nos locais usados pelo quadro de colaboradores.",
-      "Fluxo de chamados, contestação, bloqueio e segunda via.",
-      "Relatórios, centros de custo, permissões e integrações necessárias.",
-      "Comunicação da política para evitar uso incorreto ou expectativa desalinhada."
+      "Conferi os estabelecimentos mais usados para cada saldo de VA e VR.",
+      "Vi o pedido no painel do RH e o resultado no aplicativo do colaborador.",
+      "Pedi a data do primeiro crédito para quem entra depois do fechamento.",
+      "Confirmei quem atende o RH e como uma ocorrência é acompanhada.",
+      "Separei o preço dos benefícios dos serviços opcionais na proposta."
     ],
-    "fit": "Pode ser considerada quando há despesas corporativas além dos benefícios e a empresa quer testar uma jornada integrada. Peça a demonstração de reembolso, centro de custo, conciliação e tratamento de exceções. Compare o pacote efetivamente necessário, sem somar módulos que o time não utilizará.",
+    "fit": "A Flash entra na lista final se a equipe conseguir usar os saldos nos locais prioritários e o RH tiver um caminho viável para lidar com admissões fora do calendário. Deixe cada prazo por escrito na proposta.",
     "faq": [
       {
-        "question": "Benefício flexível significa uso sem regras?",
-        "answer": "Não. A empresa precisa definir categorias, elegibilidade, limites e comunicação. As possibilidades concretas dependem do produto e das condições contratadas."
+        "question": "Quanto custa contratar a Flash para a empresa?",
+        "answer": "Peça uma cotação com o número de cartões, os saldos e os módulos que o RH pretende contratar. Solicite o valor do primeiro mês e o dos meses seguintes, incluindo eventuais cobranças por emissão, entrega ou reposição."
       },
       {
-        "question": "O aplicativo é suficiente para decidir?",
-        "answer": "Não. Experiência digital é um critério, mas rede, atendimento, relatórios, implantação e custo total também precisam ser comparados."
+        "question": "Como conferir se o cartão Flash atende a equipe?",
+        "answer": "Selecione mercados e restaurantes usados pelas equipes e confirme a aceitação de cada categoria. Na demonstração, compare o valor solicitado pelo RH com o que aparece no aplicativo para cada pessoa no teste."
+      },
+      {
+        "question": "O que pedir na demonstração da Flash para o RH?",
+        "answer": "Simule uma admissão após o fechamento. Peça ao fornecedor que mostre quem pode aprovar o pedido complementar, quando o crédito aparece e qual comprovante o financeiro recebe."
       }
     ],
     "attention": [
@@ -283,7 +291,8 @@
         "url": "https://flashapp.com.br/contato"
       }
     ],
-    "checkedAt": "2026-10-14"
+    "checkedAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
   },
   {
     "slug": "caju-beneficios",

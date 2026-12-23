@@ -3,6 +3,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const copy = JSON.parse(fs.readFileSync(new URL('./search-copy.json', import.meta.url), 'utf8'));
+// Some legacy articles use 2030-01-01 as a placeholder, not a revision date.
+function searchModifiedAt(value) {
+  const date = value?.slice(0, 10);
+  return date > '2026-12-14' && date !== '2030-01-01' ? value : '2026-12-14';
+}
 const esc = s => s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 export function applySearch(root) {
   const sitemap = path.join(root,'sitemap.xml');
@@ -26,7 +31,7 @@ export function applySearch(root) {
           if (['BlogPosting','Article','NewsArticle'].includes(node['@type'])) {
             node.headline=h1.replace(/<[^>]*>/g,'');
             node.description=description;
-            node.dateModified='2026-12-14';
+            node.dateModified = searchModifiedAt(node.dateModified);
           }
           if(node['@type']==='WebPage') {node.name=title;node.description=description;}
         }
@@ -39,8 +44,8 @@ export function applySearch(root) {
   xml=xml.replace(/<url>[\s\S]*?<\/url>/g,block=>{
     const loc=block.match(/<loc>(.*?)<\/loc>/)?.[1];
     if(!loc || !copy[decodeURI(new URL(loc).pathname)]) return block;
-    const stamp='<lastmod>2026-12-14</lastmod>';
-    return block.includes('<lastmod>')?block.replace(/<lastmod>([^<]+)<\/lastmod>/, (old,d)=>d.slice(0,10)>'2026-12-14' && !d.startsWith('2030-01-01')?old:stamp):block.replace('</loc>','</loc>'+stamp);
+    const stamp='<lastmod>'+searchModifiedAt(block.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1])+'</lastmod>';
+    return block.includes('<lastmod>')?block.replace(/<lastmod>[^<]+<\/lastmod>/,stamp):block.replace('</loc>','</loc>'+stamp);
   });
   fs.writeFileSync(sitemap,xml);
 }

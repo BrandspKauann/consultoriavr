@@ -25,9 +25,9 @@
     "heading": "Peça uma análise de VA e VR"
   },
   "/operadoras/ticket-beneficios/": {
-    "title": "Ticket para empresas: compare Alimentação, Restaurante e Flex",
-    "description": "Sua empresa avalia a Ticket? Verifique a aceitação perto das unidades, o processo de implantação e o suporte ao RH antes da proposta.",
-    "heading": "Ticket para empresas: qual modalidade avaliar?"
+    "title": "Ticket Benefícios para empresas | Alimentação, Restaurante e Flex",
+    "description": "Compare Ticket Alimentação, Ticket Restaurante e Ticket Flex. Veja qual modalidade atende à política da empresa e baixe a matriz de avaliação para o RH.",
+    "heading": "Qual cartão Ticket contratar para a empresa?"
   },
   "/operadoras/vr-beneficios/": {
     "title": "VR Benefícios para empresas: como avaliar a proposta",
@@ -35,8 +35,8 @@
     "heading": "VR Benefícios para sua empresa"
   },
   "/operadoras/flash-beneficios/": {
-    "title": "Flash Benefícios para empresas: rede, custos e implantação",
-    "description": "Vai contratar a Flash? Confira categorias, aceitação e suporte. Solicite uma comparação com outras operadoras para o perfil da sua equipe.",
+    "title": "Flash Benefícios vale a pena? Compare antes de contratar",
+    "description": "Compare a Flash com o cartão atual da empresa. Veja como o RH pode testar a aceitação de VA e VR, conferir custos e simular o primeiro crédito.",
     "heading": "Flash Benefícios vale a pena para sua empresa?"
   },
   "/operadoras/caju-beneficios/": {
@@ -153,7 +153,8 @@
   },
   "/conteudo/comparar-vr-flash-caju-ifood-valecard-pluxee/": {
     "title": "Compare 6 cartões de benefícios para empresas | VA e VR",
-    "description": "Compare VR, Flash, Caju, iFood, ValeCard e Pluxee por rede, implantação e suporte. Leve as prioridades do RH para uma análise."
+    "description": "Compare VR, Flash, Caju, iFood Benefícios, ValeCard e Pluxee. Veja o que perguntar sobre custos, aceitação, implantação e suporte antes de escolher o cartão.",
+    "heading": "Como comparar 6 cartões de benefícios para empresas"
   },
   "/conteudo/como-escolher-cartao-beneficios-corporativos/": {
     "title": "Cartão de benefícios: como evitar retrabalho na implantação",
@@ -164,7 +165,8 @@
     "description": "Alinhe o desenho da operação com as áreas responsáveis antes de implantar ou migrar o benefício."
   },
   "/conteudo/comparativo-vr-flash-caju-pluxee/": {
-    "title": "VR, Flash, Caju ou Pluxee? Compare para equipes por turno",
-    "description": "Avalie quatro operadoras pela rotina de unidades com horários diferentes, demanda de suporte e rede de alimentação."
+    "title": "VR, Flash, Caju ou Pluxee? Compare por turno e unidade",
+    "description": "Veja como comparar VR, Flash, Caju e Pluxee por unidade e horário. Uma simulação mostra por que o número de restaurantes pode esconder um turno sem opções.",
+    "heading": "VR, Flash, Caju ou Pluxee para equipes por turno?"
   }
 }

@@ -221,7 +221,7 @@ const cancelScroll = () => cancelAnimationFrame(scrollFrame);
 addEventListener('wheel', cancelScroll, { passive: true });
 addEventListener('touchstart', cancelScroll, { passive: true });
 addEventListener('keydown', cancelScroll);
-for (const link of document.querySelectorAll('.operator-reading-nav a, .operator-hero-explore')) {
+for (const link of document.querySelectorAll('.operator-reading-nav a[href^="#"], .operator-hero-explore[href^="#"]')) {
   link.addEventListener('click', event => {
     if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const target = document.querySelector(link.getAttribute('href'));

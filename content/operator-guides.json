@@ -37,29 +37,29 @@
   },
   "flash-beneficios": {
     "image": "gestao-rh",
-    "lead": "Compare rede, categorias, suporte e implantação antes de contratar.",
+    "lead": "Compare a Flash com o cartão atual da empresa. Veja como o RH pode testar a aceitação de VA e VR, conferir custos e simular o primeiro crédito.",
     "focus": "Rede de aceitação, categorias, suporte e implantação",
     "evaluationCriteria": [
-      {"title": "Rede de aceitação", "text": "Confira mercados e restaurantes usados pelo seu time. A Flash informa aceitação pela bandeira Visa, mas a compra também depende do saldo e da categoria do estabelecimento. A central de ajuda orienta usar voucher em alimentação e refeição e crédito nas demais categorias.", "source": "https://faq.flashapp.com.br/kb/guide/pt-BR/como-posso-usar-meu-saldo-flash-3ONw5XRp4T/Steps/4198175", "sourceLabel": "Ver regras de uso na Flash"},
-      {"title": "Categorias de benefícios", "text": "A Flash apresenta alimentação, refeição, saúde, mobilidade, educação, home office, cultura e vale-transporte. Confirme quais categorias estarão contratadas e como os saldos e as regras refletem a política da sua empresa.", "source": "https://flashapp.com.br/motivos", "sourceLabel": "Consultar categorias oficiais"},
-      {"title": "Suporte para RH e colaboradores", "text": "A Flash mantém formulário para administradores e gestores, central de ajuda para colaboradores e WhatsApp para seus produtos. Defina quem abre os chamados, como o RH acompanha cada caso e quais prazos estão previstos na proposta.", "source": "https://flashapp.com.br/contato", "sourceLabel": "Conhecer os canais oficiais"},
-      {"title": "Implantação e primeiro crédito", "text": "A Flash informa onboarding assistido. Antes de mudar, combine cadastro dos colaboradores, categorias, pagamento do pedido, acesso ao cartão virtual e entrega dos cartões físicos. Registre os prazos aplicáveis à sua empresa e o responsável por cada etapa.", "source": "https://flashapp.com.br/motivos", "sourceLabel": "Ver como funciona a implantação"}
+      {"title": "Rede de aceitação", "text": "A Flash orienta o uso da função voucher para alimentação e refeição. Confirme com a operadora se o saldo contratado pode ser usado nos mercados e restaurantes escolhidos para o teste.", "source": "https://faq.flashapp.com.br/kb/guide/pt-BR/como-posso-usar-meu-saldo-flash-3ONw5XRp4T/Steps/4198175", "sourceLabel": "Ver regras de uso na Flash"},
+      {"title": "Categorias de benefícios", "text": "A Flash apresenta categorias como alimentação, refeição, mobilidade e educação. Peça que a proposta identifique quais estarão disponíveis para cada grupo da empresa.", "source": "https://flashapp.com.br/motivos", "sourceLabel": "Consultar categorias oficiais"},
+      {"title": "Suporte para RH e colaboradores", "text": "A Flash oferece um formulário de atendimento para administradores e gestores. Pergunte como acompanhar uma solicitação aberta pela empresa e quando esperar a primeira resposta.", "source": "https://flashapp.com.br/contato", "sourceLabel": "Conhecer os canais oficiais"},
+      {"title": "Implantação e primeiro crédito", "text": "A Flash informa que oferece implantação assistida. Solicite o calendário de cadastro, pagamento, entrega e liberação do primeiro crédito para as suas unidades.", "source": "https://flashapp.com.br/motivos", "sourceLabel": "Ver como funciona a implantação"}
     ],
     "campaign": {
-      "headline": "Vale a pena quando a operação combina com a sua empresa.",
-      "pitch": "Avalie a Flash pelo que seu time precisa usar e pelo que o RH precisa administrar. Compare a rede de aceitação, as categorias, os canais de suporte e o plano de implantação com orientação especializada.",
+      "headline": "O que muda entre o pedido do RH e o saldo no aplicativo?",
+      "pitch": "Vale considerar a troca se a Flash resolver um problema concreto da equipe e o custo dos serviços que a empresa vai usar couber no orçamento.",
       "paragraphs": [
-        "Para decidir se a Flash vale a pena para seu RH, comece pelos locais onde os colaboradores usam os benefícios, pelas categorias previstas na política, pelo atendimento em caso de problema e pelo primeiro crédito. A análise reúne esses critérios em uma comparação prática, com base nas informações oficiais e nas condições da proposta da sua empresa.",
-        "Para uma empresa com reembolsos, viagens e diferentes políticas de benefícios, vale explorar também a gestão de despesas. Para outra, o melhor escopo pode começar apenas por alimentação e refeição. A consultoria ajuda a separar essas necessidades, comparar os módulos previstos na proposta e enxergar o potencial de simplificação sem contratar funções que não terão uso. Uma escolha mais inteligente começa pelo tamanho certo da solução."
+        "Na demonstração, cadastre dois perfis fictícios. Um recebe só alimentação. O outro recebe alimentação e refeição. Peça para ver o pedido no painel do RH e, em seguida, os saldos que cada pessoa consultaria no aplicativo. Confira quem consegue corrigir um valor antes da aprovação.",
+        "Uma proposta de benefícios pode incluir outros serviços. Para decidir quais entram no contrato, peça ao RH e ao financeiro que identifiquem a tarefa que cada recurso substituiria e o custo que de fato deixaria de existir."
       ],
       "highlights": [
-        {"title": "Flexibilidade com direção", "text": "Categorias e saldos devem traduzir o que sua empresa quer oferecer. Organize a política para cada público e explore como ela aparece no cartão e no aplicativo. Assim, a conversa sobre benefícios flexíveis ganha um objetivo concreto: uma experiência compreensível para o colaborador e administrável para o RH."},
-        {"title": "Despesas com um caminho definido", "text": "Quando despesas fazem parte da demanda, acompanhe uma situação inteira: limite, aprovação, comprovante e prestação de contas. Essa visão permite comparar como a Flash pode entrar no fluxo do financeiro e quais etapas precisam continuar com a equipe. O produto e os serviços incluídos dependem da proposta."},
-        {"title": "Pessoas no centro da implantação", "text": "Uma mudança de cartão também é uma mudança de hábito. Planeje acessos, comunicação e canais de ajuda para que gestores e colaboradores saibam por onde começar. A oportunidade de modernizar os benefícios precisa chegar acompanhada de um plano que funcione no primeiro crédito e nos meses seguintes."}
+        {"title": "Aceitação no endereço certo", "text": "Escolha um restaurante e um mercado que concentram o uso da equipe. Anote o endereço da loja, a categoria da compra e a resposta do fornecedor para cada local. Se um dos endereços motivou a troca, peça uma confirmação específica para ele."},
+        {"title": "Fechamento com o financeiro", "text": "Peça um relatório de exemplo com dois centros de custo. Confira se a soma bate com o pedido e se um ajuste posterior fica visível para quem concilia a fatura."},
+        {"title": "Suporte na implantação", "text": "Pergunte quem acompanha uma entrega atrasada e como o RH descobre quais pessoas ainda estão sem acesso ao benefício no primeiro dia. Combine quando a equipe vai receber uma atualização do caso."}
       ],
       "closing": [
-        "Vamos colocar a Flash na comparação da sua empresa? Conte como o RH trabalha hoje, quais categorias são necessárias e se há uma demanda de despesas corporativas. Esse contexto ajuda a distinguir o que agrega valor do que apenas amplia o pacote.",
-        "A consultoria organiza as perguntas, a leitura da proposta e os critérios de implantação. Você ganha um caminho para decidir com mais clareza, seja para adotar a Flash, negociar outra opção ou manter a operação atual."
+        "Leve à Consultoria VR o número de pessoas por unidade e uma tarefa que o RH quer simplificar. Com esses dados, é possível comparar o escopo da Flash com o do cartão atual.",
+        "Se a dúvida estiver em um serviço opcional, peça a comparação com e sem o módulo antes de incluí-lo no orçamento."
       ]
     },
     "checks": [
@@ -72,9 +72,9 @@
       {"title": "Despesas corporativas", "text": "Siga uma despesa do limite à prestação de contas: solicitação, aprovação, comprovante e fechamento. Benefício e despesa podem estar no mesmo ecossistema, mas não devem perder suas regras e responsabilidades próprias."},
       {"title": "Gestão de pessoas", "text": "Verifique os módulos previstos no pacote e a participação do RH, dos gestores e do financeiro. Uma plataforma integrada só ajuda quando as permissões e os processos fazem sentido para quem trabalha nela todos os meses."}
     ],
-    "scenarioTitle": "Uma plataforma completa pode simplificar. Ou criar mais uma rotina.",
-    "scenario": "Imagine um RH que administra os benefícios enquanto o financeiro confere reembolsos em outra ferramenta. A pergunta para a Flash é se o fluxo proposto reduz digitação e conciliação, ou se apenas reúne telas. Faça o teste com uma situação real, sem dados pessoais de colaboradores.",
-    "action": "Peça uma demonstração ponta a ponta de benefício e despesa. Registre as etapas que deixam de ser manuais e as que continuam dependendo da sua equipe.",
+    "scenarioTitle": "Uma admissão na sexta muda o pedido já aprovado?",
+    "scenario": "Em um exemplo fictício, o RH fecha a carga de 42 pessoas na quinta e confirma uma nova admissão na sexta. A pessoa começa na segunda. Peça à Flash que mostre como incluir apenas esse crédito e qual data de uso seria possível.",
+    "action": "Confira se a inclusão exige refazer o pedido de 42 pessoas. Se o prazo passar da segunda, negocie outra data de corte antes de planejar a troca.",
     "imageAlt": "Profissionais conferindo a gestão de benefícios"
   },
   "caju-beneficios": {
@@ -223,7 +223,7 @@
   },
   "ticket-beneficios": {
     "image": "uso-restaurante",
-    "lead": "Compare Ticket Alimentação, Restaurante e Flex pela aceitação, implantação e rotina do RH.",
+    "lead": "Compare Ticket Alimentação, Ticket Restaurante e Ticket Flex. Veja qual modalidade atende à política da empresa e baixe a matriz de avaliação para o RH.",
     "focus": "Modalidade, rede credenciada e carga mensal",
     "comparisonMatrix": [
       {"criterion": "Aceitação por unidade", "evidence": "Confira a mesma lista de mercados e restaurantes para cada proposta. Registre quais locais aceitam o produto, o saldo aplicável e o que ficou pendente."},
@@ -233,20 +233,20 @@
       {"criterion": "Condições comerciais", "evidence": "Compare propostas com o mesmo número de pessoas e modalidades. Registre os serviços incluídos, a vigência, as taxas e as condições de saída."}
     ],
     "campaign": {
-      "headline": "Ticket para as compras, para o almoço e para o jeito do seu time.",
-      "pitch": "Use a matriz para conferir a rede nos locais onde o time usa o cartão e registrar prazos, condições da proposta e canais de atendimento.",
+      "headline": "A empresa precisa reservar uma parte do valor para o almoço?",
+      "pitch": "Para compras de mercado, avalie o Ticket Alimentação. Para refeições prontas, o Ticket Restaurante. Se a empresa admite um saldo comum para os dois usos, inclua o Ticket Flex na cotação.",
       "paragraphs": [
-        "O cartão certo começa por uma pergunta simples: como seu time se alimenta no dia a dia? Há quem compre alimentos para casa, quem almoce perto da empresa e quem precise combinar as duas situações. Ao conhecer Ticket Alimentação, Restaurante e Flex, coloque essas diferenças no centro da conversa. A modalidade precisa acompanhar a política da empresa e a experiência dos colaboradores.",
-        "A Ticket pode entrar tanto na comparação do primeiro benefício quanto na revisão de uma operação já existente. A consultoria ajuda a transformar essa intenção em um escopo: quais públicos serão atendidos, que locais precisam entrar na validação e como o RH fará os pedidos e acompanhará o crédito. Uma proposta fica mais convincente quando sua empresa consegue enxergar o caminho entre a contratação e o primeiro uso."
+        "Essa resposta muda a cotação. A Ticket apresenta o Flex com um saldo único para compras de alimentos e refeições na rede credenciada. Quando a política da empresa fixa valores separados para cada finalidade, o RH precisa conferir se o produto preserva essa divisão.",
+        "Antes de pedir preços, escolha um mercado e um restaurante de referência para cada unidade. Confira os dois endereços na rede do produto cotado e guarde a data da consulta. Uma loja da mesma rede em outro bairro pode ter condições de atendimento diferentes."
       ],
       "highlights": [
-        {"title": "Alimentação para a rotina de casa", "text": "No Ticket Alimentação, dê atenção aos supermercados e outros locais de compra de alimentos relevantes para os colaboradores. Não limite o mapa à região da empresa: a distribuição de moradia também importa. A comparação ganha qualidade quando considera o produto exato e a cobertura útil para cada público."},
-        {"title": "Restaurante para a hora da refeição", "text": "No Ticket Restaurante, olhe para refeições prontas e horários de uso. Equipes com turnos distintos podem ter necessidades diferentes perto da mesma unidade. Ao validar a rede credenciada, inclua exemplos que representem a hora do almoço, as jornadas de campo e os horários menos convencionais."},
-        {"title": "Flex para uma política combinada", "text": "Quando alimentação e restaurante precisam estar no mesmo cartão, coloque Ticket Flex na demonstração. Entenda as regras do produto e a forma de administrar a política proposta. Essa explicação é importante para alinhar a escolha do RH ao que o colaborador poderá utilizar no dia a dia."}
+        {"title": "Ticket Alimentação", "text": "Escolha os bairros em que a equipe faz compras de alimentos. Confira os mercados mais usados, inclusive os que ficam longe da sede. Confirme o endereço de cada filial que a equipe mencionou na consulta."},
+        {"title": "Ticket Restaurante", "text": "Considere o tempo de caminhada, a fila e o funcionamento da cozinha. Verifique com a equipe de campo em que parte do trajeto ela costuma parar para almoçar."},
+        {"title": "Ticket Flex", "text": "Peça para ver o saldo após uma compra de mercado e uma refeição. Confira se o histórico apresentado permite explicar as duas despesas ao colaborador. Peça também o modelo de extrato que será usado para esclarecer dúvidas sobre o saldo disponível."}
       ],
       "closing": [
-        "Quer colocar a Ticket na comparação da sua empresa? Traga o perfil dos colaboradores, as modalidades atuais e os locais que não podem ficar de fora. A análise parte dessas informações para organizar rede, gestão e condições comerciais.",
-        "Você pode avançar sem decidir a modalidade no escuro. A consultoria ajuda a distinguir Alimentação, Restaurante e Flex e a preparar uma escolha que faça sentido para a empresa, para o RH e para quem vai utilizar o cartão."
+        "Para comparar a Ticket com o contrato atual, preencha a matriz com as localidades, a quantidade de cartões e a regra de distribuição de VA e VR.",
+        "A Consultoria VR pode revisar com o RH as condições que ficaram pendentes na demonstração antes do pedido final de preços."
       ]
     },
     "checks": [
@@ -259,9 +259,9 @@
       {"title": "Ticket Restaurante", "text": "Olhe para a refeição pronta e para o horário de uso. Um local credenciado que não atende o turno de trabalho pode não resolver a necessidade do colaborador. Verifique o produto exato e a amostra de estabelecimentos."},
       {"title": "Ticket Flex", "text": "Reúne alimentação e restaurante em um cartão. Confira as regras do produto e a forma de administrar a política proposta. A decisão deve explicar para RH e colaboradores como o benefício será usado, sem presumir aceitação de qualquer compra."}
     ],
-    "scenarioTitle": "A mesma empresa pode ter três rotinas de alimentação.",
-    "scenario": "Imagine pessoas no escritório, no campo e em trabalho remoto. Antes de comparar Ticket Alimentação, Restaurante ou Flex, entenda onde cada público compra alimentos e faz suas refeições. Essa diferença pode pesar mais do que uma condição comercial isolada.",
-    "action": "Use os mesmos locais e processos para comparar propostas. Confira carga, inclusão de usuário, segunda via e atendimento com exemplos da sua empresa.",
+    "scenarioTitle": "O que sobra para o almoço depois da compra do mês?",
+    "scenario": "Em uma simulação fictícia, a empresa oferece R$ 600 por mês e quer reservar R$ 200 para refeições. Com saldo único, uma compra de R$ 450 no mercado deixaria R$ 150 para o restante do mês. Faltariam R$ 50 para preservar a reserva.",
+    "action": "Se essa reserva for obrigatória na política interna, peça uma opção que mantenha R$ 400 e R$ 200 separados. Se cada pessoa puder decidir a divisão, avalie a modalidade Flex.",
     "imageAlt": "Uso de cartão de refeição no almoço"
   }
 }

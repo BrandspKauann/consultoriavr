@@ -1217,6 +1217,107 @@ body {
   background: #e7efeb;
 }
 
+.article-landing__comparison {
+  grid-column: 1 / -1;
+  min-width: 0;
+  overflow-x: auto;
+  container-type: inline-size;
+}
+
+.article-landing__comparison:focus-visible,
+.article-landing__comparison a:focus-visible {
+  outline: 3px solid var(--hirayama-teal);
+  outline-offset: 3px;
+}
+
+.article-landing__comparison table {
+  width: 100%;
+  border-spacing: 0;
+  background: #fff;
+  color: var(--hirayama-teal);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.article-landing__comparison caption {
+  position: sticky;
+  left: 0;
+  width: 100cqi;
+  padding: 0 0 14px;
+  font-weight: 750;
+  font-size: 1.125rem;
+  text-align: left;
+}
+
+.article-landing__comparison th,
+.article-landing__comparison td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #b7cbc3;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-landing__comparison thead th {
+  background: var(--hirayama-teal);
+  color: #fff;
+  border-bottom: 3px solid var(--hirayama-amber);
+}
+
+.article-landing__comparison th:first-child {
+  position: sticky;
+  left: 0;
+  width: 22%;
+}
+
+.article-landing__comparison tbody th {
+  background: var(--hirayama-offwhite);
+  border-right: 1px solid #b7cbc3;
+}
+
+.article-landing__comparison a {
+  text-underline-offset: 3px;
+}
+
+@container (width < 38rem) {
+  .article-landing__comparison table {
+    font-size: 0.9375rem;
+  }
+
+  .article-landing__comparison th,
+  .article-landing__comparison td {
+    padding: 12px 8px;
+  }
+
+  /* Uma pergunta ou resposta inteira ao lado do critério fixo. */
+  .article-landing__comparison table:not(:has(th:nth-child(4))) {
+    table-layout: fixed;
+    min-width: min(38rem, 200cqi - 7.5rem);
+  }
+
+  .article-landing__comparison table:has(th:nth-child(4)) {
+    min-width: 21.75rem;
+  }
+
+  .article-landing__comparison caption::after {
+    content: "Deslize ou use as setas para ver as colunas ↔";
+    display: block;
+    margin-top: 4px;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .article-landing__comparison th:first-child {
+    width: 7.5rem;
+  }
+}
+
+@container (width >= 21.75rem) {
+  .article-landing__comparison table:has(th:nth-child(4)) caption::after {
+    content: none;
+  }
+}
+
 .article-landing__chapter-heading > p {
   margin: 20px 0 10px;
   color: rgba(16, 63, 59, 0.52);

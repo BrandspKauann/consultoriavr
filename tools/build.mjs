@@ -47,16 +47,122 @@ const basePosts = [
   {
     source: 'base',
     slug: 'comparativo-vr-flash-caju-pluxee',
-    seoTitle: 'Flash ou Caju? Compare cartões de benefícios com VR e Pluxee',
-    title: 'Comparativo entre VR, Flash, Caju e Pluxee para empresas com rotina operacional intensa',
-    shortTitle: 'Comparativo',
+    seoTitle: 'VR, Flash, Caju ou Pluxee? Compare por turno e unidade',
+    title: 'VR, Flash, Caju ou Pluxee para equipes por turno?',
+    shortTitle: 'Cartões por turno',
     category: 'Comparativo',
-    description: 'Uma leitura prática sobre diferenças de rede, experiência do colaborador, governança e suporte ao RH.',
+    description: 'Veja como comparar VR, Flash, Caju e Pluxee por unidade e horário. Uma simulação mostra por que o número de restaurantes pode esconder um turno sem opções.',
     image: '/assets/blog/base/comparativo-operadoras.jpg',
-    imageAlt: 'Comparativo entre cartões de benefícios corporativos',
-    readTime: 7,
+    imageAlt: 'Quatro cartões coloridos diante de um notebook com mapa do Brasil e gráficos',
+    readTime: 5,
     publishAt: '2026-08-03T12:00:00.000Z',
-    keywords: ['comparativo VR Flash Caju Pluxee', 'benefícios corporativos', 'cartão alimentação', 'cartão refeição', 'consultoria RH']
+    updatedAt: '2026-12-23',
+    keywords: [ 'comparativo VR Flash Caju Pluxee', 'vale-refeição por turno', 'aceitação por unidade', 'restaurantes no turno da noite', 'cartão de benefícios' ],
+    openingTitle: 'O último pedido sai às 21h45. O intervalo começa às 22h.',
+    intro: [
+      'No exemplo fictício de uma fábrica, o restaurante em frente à portaria fecha às 23h. Às 22h, porém, a cozinha já encerrou os pedidos. Para os 15 funcionários que saem juntos para jantar, aquele endereço pouco ajuda.',
+      'Ao comparar as propostas de VR, Flash, Caju e Pluxee, conte onde cada grupo consegue pedir, pagar, comer e voltar a tempo. Faça uma conta para cada unidade e turno. Somar os endereços da empresa inteira esconde justamente quem pode ficar sem jantar.'
+    ],
+    sections: [
+      {
+        heading: 'Quanto tempo sobra para comer?',
+        summary: 'Desconte ida, fila e volta do intervalo. Confira até que horas a cozinha aceita pedidos.',
+        paragraphs: [
+          'Na fábrica, o intervalo vai das 22h às 22h30. São seis minutos a pé para chegar ao segundo restaurante e mais seis para voltar. Com oito minutos de fila, **sobram dez minutos para jantar**. Quem olha apenas a distância no mapa perde essa informação.',
+          'Pergunte a quem faz o turno quanto tempo a fila leva quando a equipe inteira chega. Se o local aceita encomendas, confira se o pedido antecipado cabe na rotina e se o cartão pode ser usado na retirada. Um horário de sábado merece outra consulta.'
+        ],
+        links: [ { label: 'Como testar a rede de vale-refeição à noite', url: '/conteudo/vale-refeicao-turno-noturno-como-testar-rede/' } ]
+      },
+      {
+        heading: 'Como conferir o mesmo endereço nas quatro propostas?',
+        summary: 'Registre a loja, o produto e o horário. Use a consulta da operadora e confirme o atendimento com a cozinha.',
+        paragraphs: [
+          'Entregue às quatro operadoras a mesma lista de lojas, com rua, número e unidade de referência. Um restaurante pode aparecer no mapa enquanto o pagamento com o saldo de refeição ainda precisa de confirmação.',
+          'As orientações oficiais abaixo, consultadas em 23 de dezembro de 2026, ajudam a formular as perguntas. Faça todas as verificações com as quatro empresas. **Uma consulta sem resposta fica pendente** até a operadora esclarecer o caso.'
+        ],
+        table: {
+          caption: 'Por onde começar a conferência de cada cartão',
+          columns: [ 'Operadora e fonte oficial', 'O que conferir com a operadora', 'O que registrar na unidade' ],
+          rows: [
+            [
+              { label: 'VR · SuperApp', url: 'https://www.vr.com.br/superapp' },
+              'A loja indicada no mapa corresponde à filial perto da portaria?',
+              'Endereço completo e trajeto a pé.'
+            ],
+            [
+              { label: 'Flash · uso dos saldos', url: 'https://faq.flashapp.com.br/kb/guide/pt-BR/como-posso-usar-meu-saldo-flash-3ONw5XRp4T/Steps/4198175' },
+              'A loja aceita o saldo de refeição na função voucher?',
+              'Produto e forma de pagamento confirmados.'
+            ],
+            [
+              { label: 'Caju · orientação para o RH', url: 'https://produtos.caju.com.br/mudanca-voucher-rh' },
+              'Que orientação dar se a loja ainda não oferecer a opção voucher?',
+              'Resposta para esse estabelecimento e data da consulta.'
+            ],
+            [
+              { label: 'Pluxee · Onde Usar', url: 'https://www.pluxee.com.br/helpcenter/beneficiarios/onde-usar-pluxee/' },
+              'A loja aparece com o filtro do cartão ou da carteira de refeição da proposta?',
+              'Filtro aplicado e nome da loja localizada.'
+            ]
+          ]
+        }
+      },
+      {
+        heading: 'Oito opções de cada lado. Onde está o desempate?',
+        summary: 'Duas ofertas somam oito opções cada. Em uma delas, os 15 funcionários da noite ficam sem restaurante.',
+        paragraphs: [
+          'Na simulação, a empresa tem 180 pessoas. O RH definiu um mínimo de **dois locais viáveis por turno** para ter uma alternativa em caso de fechamento. É um critério desta empresa, que você pode adaptar ao seu contexto.',
+          'A tabela apresenta duas propostas fictícias, sem vínculo com as marcas citadas. Cada número representa os locais em que o grupo conseguiria jantar ou almoçar no intervalo e usar o saldo previsto. Se uma loja atende em dois horários, entra nas duas linhas.'
+        ],
+        table: {
+          caption: 'Simulação de locais viáveis por unidade e intervalo',
+          columns: [ 'Unidade e horário', 'Equipe', 'Proposta A', 'Proposta B' ],
+          rows: [
+            [ 'Escritório, 12h às 13h', '90 pessoas', '4 locais', '3 locais' ],
+            [ 'Fábrica, 11h30 às 12h10', '75 pessoas', '4 locais', '3 locais' ],
+            [ 'Fábrica, 22h às 22h30', '15 pessoas', 'Nenhum', '2 locais' ]
+          ]
+        }
+      },
+      {
+        heading: 'A fábrica pode avançar com a proposta B?',
+        paragraphs: [
+          'A proposta B atende aos três grupos. Na A, 165 de 180 pessoas teriam alternativas, mas as 15 restantes pertencem ao mesmo turno. O RH pode levar B à negociação e pedir a A dois endereços que atendam à noite antes de reconsiderá-la.',
+          'Agora suponha que a fábrica já ofereça jantar no refeitório de segunda a sábado. Se o cartão for necessário ali só aos domingos, **o teste decisivo passa a ser o de domingo**. Confira esse dia antes de descartar uma opção com base no expediente de segunda a sexta.'
+        ],
+        links: [ { label: 'Como organizar a consulta de estabelecimentos por CEP', url: '/conteudo/rede-credenciada-por-cep-testar-aceitacao-cartao/' } ]
+      }
+    ],
+    faqTitle: 'Dúvidas sobre a contagem de locais por turno',
+    decision: {
+      title: 'O que levar da visita à filial',
+      intro: 'Use uma ficha para cada combinação de unidade, dia e intervalo. Guarde o resultado de cada operadora na mesma ficha.',
+      steps: [
+        [ 'Comece pela portaria', 'Marque a hora de saída e a de retorno. Inclua o tempo para retirar a refeição quando há fila.' ],
+        [ 'Confira a compra', 'Anote loja, produto, saldo, confirmação de aceitação e data. Registre à parte a hora do último pedido.' ],
+        [ 'Ouça quem faz o turno', 'Peça à liderança local que confirme se o grupo consegue comer no intervalo. Volte aos endereços ainda em dúvida.' ]
+      ],
+      metricsTitle: 'O que acompanhar nas primeiras escalas',
+      metricsIntro: 'Revise a ficha com a equipe depois da primeira semana completa, incluindo os fins de semana trabalhados.',
+      metrics: [
+        [ 'Cozinha aberta', 'Quais locais ainda recebem pedidos no início de cada pausa?' ],
+        [ 'Tempo de volta', 'A equipe consegue retornar no horário quando todos saem juntos?' ],
+        [ 'Pagamento', 'Em que loja e com qual saldo houve recusa durante a refeição?' ],
+        [ 'Alternativa', 'Se o local habitual fechar, onde o grupo pode jantar naquele dia?' ]
+      ],
+      ctaTitle: 'Qual turno tem menos opções na sua empresa?',
+      cta: 'Leve à Consultoria VR os horários e os endereços dessa unidade para comparar as quatro propostas a partir da refeição mais difícil de atender.'
+    },
+    faq: [
+      {
+        question: 'Como contar uma loja que atende dois turnos?',
+        answer: 'Registre a loja uma vez em cada turno em que a refeição seja viável. Para saber quantos endereços diferentes existem, retire as duplicidades em uma conta separada.'
+      },
+      {
+        question: 'E se nenhuma das quatro operadoras atender à unidade?',
+        answer: 'Registre o turno descoberto e peça alternativas com prazo de confirmação. Antes de programar a troca, confira com a unidade como manter o atendimento enquanto a pendência estiver aberta.'
+      }
+    ]
   }
 ];
 
@@ -91,22 +197,6 @@ const basePostContent = {
     faq: [
       { question: 'O PAT deve ser analisado apenas pelo RH?', answer: 'Não. RH, financeiro e responsáveis por compliance ou assessoria especializada devem alinhar política, documentação e operação.' },
       { question: 'A troca de operadora resolve uma política confusa?', answer: 'Não sozinha. Primeiro é preciso revisar regras e responsabilidades; depois, verificar qual solução consegue executá-las.' }
-    ]
-  },
-  'comparativo-vr-flash-caju-pluxee': {
-    intro: [
-      'Comparar marcas conhecidas sem um roteiro comum produz apresentações interessantes, mas pouca clareza para decidir. O objetivo não é montar um ranking universal.',
-      'A análise útil coloca VR, Flash, Caju e Pluxee diante das mesmas situações reais de rede, operação, suporte, governança e experiência.'
-    ],
-    sections: [
-      { heading: 'Comece pelo perfil da empresa', paragraphs: ['Porte, localidades, política, capacidade do RH e comportamento de uso mudam o peso de cada critério. Antes das demonstrações, transforme essas variáveis em uma lista curta de prioridades.'] },
-      { heading: 'Teste a operação, não só a promessa', paragraphs: ['Peça para cada fornecedor mostrar tarefas reais: cadastrar pessoas, ajustar saldos, separar acessos, gerar relatórios e resolver ocorrências. Isso revela diferenças que uma tabela comercial não mostra.'] },
-      { heading: 'Matriz para comparar com equilíbrio', bullets: ['Rede validada com uma amostra de CEPs e estabelecimentos.', 'Fluxos mensais do RH e do financeiro.', 'Canais de suporte, prazos e escalonamento.', 'Experiência do colaborador em situações comuns.', 'Custo total, implantação e condições documentadas.'] },
-      { heading: 'Decisão sem vencedor automático', paragraphs: ['Uma alternativa pode ter ótima aderência para uma empresa e criar atrito em outra. A conclusão responsável registra por que cada critério recebeu determinado peso e quais premissas ainda precisam ser confirmadas.'] }
-    ],
-    faq: [
-      { question: 'Qual é a melhor entre VR, Flash, Caju e Pluxee?', answer: 'Não há uma resposta universal. A aderência depende da rede necessária, da política, da operação e das condições atuais de cada proposta.' },
-      { question: 'Como evitar que o comparativo vire apenas uma disputa de preço?', answer: 'Use uma matriz com critérios e evidências, atribua pesos antes das propostas finais e calcule também o esforço operacional.' }
     ]
   }
 };
@@ -328,7 +418,7 @@ function articleContentFor(post) {
   const fallback = basePostContent[post.slug] || {};
   return {
     intro: post.intro?.length ? post.intro : fallback.intro || [post.description],
-    sections: [...(post.sections?.length ? post.sections : fallback.sections || []), ...(post.source === 'editorial' ? [] : articleDepthFor(post))],
+    sections: [...(post.sections?.length ? post.sections : fallback.sections || []), ...(post.source === 'editorial' || post.decision ? [] : articleDepthFor(post))],
     faq: post.faq?.length ? post.faq : fallback.faq || []
   };
 }
@@ -340,7 +430,7 @@ function excerpt(value = '', limit = 150) {
 }
 
 function renderLandingSignal(section, index) {
-  const copy = section.paragraphs?.[0] || section.bullets?.[0] || '';
+  const copy = section.summary || section.paragraphs?.[0] || section.bullets?.[0] || '';
   return `<article class="article-landing__signal">
               <span>${String(index + 1).padStart(2, '0')}</span>
               <h3>${escapeHtml(section.heading)}</h3>
@@ -348,9 +438,55 @@ function renderLandingSignal(section, index) {
             </article>`;
 }
 
+function renderArticleTable({ caption, columns, rows }, index) {
+  const formatCell = (cell) => typeof cell === 'string'
+    ? escapeHtml(cell)
+    : `<a href="${escapeHtml(cell.url)}">${escapeHtml(cell.label)}</a>`;
+  return `<div class="article-landing__comparison" tabindex="0" role="region" aria-labelledby="tabela-${index}">
+              <table>
+                <caption id="tabela-${index}">${escapeHtml(caption)}</caption>
+                <thead><tr>${columns.map(label => `<th scope="col">${escapeHtml(label)}</th>`).join('')}</tr></thead>
+                <tbody>${rows.map(([label, ...cells]) => `<tr><th scope="row">${formatCell(label)}</th>${cells.map(cell => `<td>${formatCell(cell)}</td>`).join('')}</tr>`).join('\n                  ')}</tbody>
+              </table>
+            </div>`;
+}
+
+function renderDecision({ title, intro, steps, metricsTitle, metricsIntro, metrics, ctaTitle, cta }) {
+  return `<section class="article-landing__application" id="aplicacao">
+          <div class="article-landing__application-intro">
+            <p class="article-landing__section-label">Plano de ação</p>
+            <h2>${escapeHtml(title)}</h2>
+            <p>${escapeHtml(intro)}</p>
+          </div>
+          <div class="article-landing__application-steps">
+            ${steps.map(([name, text], i) => `<article><span>${String(i + 1).padStart(2, '0')}</span><div><h3>${escapeHtml(name)}</h3><p>${escapeHtml(text)}</p></div></article>`).join('\n            ')}
+          </div>
+        </section>
+
+        <section class="article-landing__metrics">
+          <div class="article-landing__metrics-heading">
+            <p class="article-landing__section-label">Depois da decisão</p>
+            <h2>${escapeHtml(metricsTitle)}</h2>
+            <p>${escapeHtml(metricsIntro)}</p>
+          </div>
+          <div class="article-landing__metrics-grid">
+            ${metrics.map(([name, text], i) => `<article><strong>${String(i + 1).padStart(2, '0')}</strong><h3>${escapeHtml(name)}</h3><p>${escapeHtml(text)}</p></article>`).join('\n            ')}
+          </div>
+        </section>
+
+        <section class="article-landing__consulting">
+          <div>
+            <p class="article-landing__section-label">Consultoria VR</p>
+            <h2>${escapeHtml(ctaTitle)}</h2>
+            <p>${escapeHtml(cta)}</p>
+          </div>
+          <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis <span>→</span></a>
+        </section>`;
+}
+
 function renderLandingChapter(section, index) {
   const number = String(index + 1).padStart(2, '0');
-  const paragraphs = (section.paragraphs || []).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('\n              ');
+  const paragraphs = (section.paragraphs || []).map((paragraph) => `<p>${escapeHtml(paragraph).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p>`).join('\n              ');
   const links = (section.links || []).map((link) => `<p><a href="${escapeHtml(link.url)}">${escapeHtml(link.label)} →</a></p>`).join('\n              ');
   if (section.bullets?.length) {
     return `<section class="article-landing__chapter article-landing__chapter--checklist" id="secao-${index + 1}">
@@ -371,7 +507,7 @@ function renderLandingChapter(section, index) {
               <p>Ponto de decisão</p>
               <h2>${escapeHtml(section.heading)}</h2>
             </div>
-            <div class="article-landing__chapter-copy">${paragraphs}${links}</div>
+            <div class="article-landing__chapter-copy">${paragraphs}${links}</div>${section.table ? '\n            ' + renderArticleTable(section.table, index + 1) : ''}
           </div>
         </section>`;
 }
@@ -381,7 +517,7 @@ function renderArticle(post, posts) {
   const image = imageFor(post);
   const canonical = `${siteUrl}${route}`;
   const content = articleContentFor(post);
-  const decisionTopics = content.sections.slice(0, 3).map((section) => section.heading.toLowerCase()).join(', ');
+  const citations = [...(post.sources || []).map(item => item.url), ...content.sections.flatMap(section => section.table?.rows.flatMap(row => row.filter(cell => cell.url).map(cell => cell.url)) || [])];
   const related = posts.filter((item) => item.slug !== post.slug).slice(0, 3);
   const structuredData = [
     {
@@ -401,7 +537,7 @@ function renderArticle(post, posts) {
       mainEntityOfPage: canonical,
       keywords: post.keywords || [],
       articleSection: post.category,
-      ...(post.sources?.length ? { citation: post.sources.map((source) => source.url) } : {})
+      ...(citations.length ? { citation: citations } : {})
     },
     {
       '@context': 'https://schema.org',
@@ -492,7 +628,7 @@ ${editorialNav('content')}
 
         ${content.sections.map(renderLandingChapter).join('\n        ')}
 
-        <section class="article-landing__application" id="aplicacao">
+        ${post.decision ? renderDecision(post.decision) : `<section class="article-landing__application" id="aplicacao">
           <div class="article-landing__application-intro">
             <p class="article-landing__section-label">Da análise para a rotina</p>
             <h2>Como transformar esta leitura em um plano de ação.</h2>
@@ -526,11 +662,11 @@ ${editorialNav('content')}
             <p>A Consultoria VR reúne rede, operação, governança e custo total para apoiar a decisão de RH, financeiro e liderança.</p>
           </div>
           <a class="profile-cta" href="/quiz-rede-aberta-ou-fechada/">Solicitar análise grátis <span>→</span></a>
-        </section>
+        </section>`}
 
         ${content.faq.length ? `<section class="article-landing__faq" id="faq">
           <p class="article-landing__section-label">Perguntas frequentes</p>
-          <h2>Respostas diretas antes do próximo passo.</h2>
+          <h2>${escapeHtml(post.faqTitle || 'Respostas diretas antes do próximo passo.')}</h2>
           <div>${content.faq.map((item) => `<details><summary>${escapeHtml(item.question)}<span>+</span></summary><p>${escapeHtml(item.answer)}</p></details>`).join('\n            ')}</div>
         </section>` : ''}
 
