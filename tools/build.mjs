@@ -12,6 +12,7 @@ const operatorSupport = JSON.parse(await fs.readFile(path.join(contentDir, 'oper
 const scheduledPath = path.join(contentDir, 'scheduled-posts.json');
 const publishedPath = path.join(contentDir, 'published-scheduled-posts.json');
 const editorialPath = path.join(contentDir, 'editorial-posts.json');
+const magazinePath = path.join(contentDir, 'magazine-posts.json');
 const operatorsPath = path.join(contentDir, 'operators.json');
 const publishedAssetsDir = path.join(contentDir, 'published-assets', 'blog');
 const publicScheduledAssetsDir = path.join(projectDir, 'assets', 'blog', 'scheduled');
@@ -282,7 +283,7 @@ function editorialNav(current = '') {
     </nav>`;
 }
 
-function head({ title, description, keywords = [], canonical, type = 'website', image = '/hero-reuniao-empresarial.jpg', structuredData = [], noindex = false }) {
+function head({ title, description, keywords = [], canonical, type = 'website', image = '/hero-reuniao-empresarial.jpg', structuredData = [], noindex = false, imageAlt = title, magazine = false }) {
   const imageUrl = absoluteUrl(image);
   return `<head>
 ${googleTagManagerHead()}
@@ -302,7 +303,7 @@ ${noindex ? '    <meta name="robots" content="noindex, follow" />\n' : ''}    <m
     <meta property="og:url" content="${escapeHtml(canonical)}" />
     <meta property="og:site_name" content="Consultoria VR" />
     <meta property="og:image" content="${escapeHtml(imageUrl)}" />
-    <meta property="og:image:alt" content="${escapeHtml(title)}" />
+    <meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
@@ -312,7 +313,7 @@ ${noindex ? '    <meta name="robots" content="noindex, follow" />\n' : ''}    <m
     <link rel="stylesheet" href="/lead-flow.css?v=popup-v2" />
     <link rel="stylesheet" href="/operator-experience.css" />
     <link rel="stylesheet" href="/profile-cta.css" />
-    <script type="module" src="/lead-flow.js?v=validacao-v1"></script>
+${magazine ? '    <link rel="stylesheet" href="/article-magazine.css" />\n    <script type="module" src="/article-magazine.js"></script>\n    <script defer src="/behavior-v1.js"></script>\n' : ''}    <script type="module" src="/lead-flow.js?v=validacao-v1"></script>
 ${structuredData.map((item) => `    <script type="application/ld+json">${safeJson(item)}</script>`).join('\n')}
   </head>`;
 }
@@ -418,7 +419,7 @@ function articleContentFor(post) {
   const fallback = basePostContent[post.slug] || {};
   return {
     intro: post.intro?.length ? post.intro : fallback.intro || [post.description],
-    sections: [...(post.sections?.length ? post.sections : fallback.sections || []), ...(post.source === 'editorial' || post.decision ? [] : articleDepthFor(post))],
+    sections: [...(post.sections?.length ? post.sections : fallback.sections || []), ...(post.source === 'editorial' || post.source === 'magazine' || post.decision ? [] : articleDepthFor(post))],
     faq: post.faq?.length ? post.faq : fallback.faq || []
   };
 }
@@ -512,13 +513,84 @@ function renderLandingChapter(section, index) {
         </section>`;
 }
 
+function renderMagazine(post, canonical, structuredData) {
+  const e = escapeHtml;
+  const title = post.accent && post.title.endsWith(post.accent)
+    ? `${e(post.title.slice(0, -post.accent.length))}<em>${e(post.accent)}</em>`
+    : e(post.title);
+  const toc = post.sections.map((s, i) => `<li><a href="#secao-${i + 1}">${e(s.heading)}</a></li>`).join('');
+  const link = encodeURIComponent(canonical);
+  const chapters = post.sections.map((section, i) => `
+        <section id="secao-${i + 1}">
+          <h2>${e(section.heading)}</h2>
+          ${i === 1 && post.inset ? `<img class="mag-photo" loading="lazy" src="${e(post.inset)}" alt="${e(post.insetAlt)}" />` : ''}
+          ${section.paragraphs.map(p => `<p>${e(p).replace(/==(.+?)==/g, '<mark>$1</mark>')}</p>`).join('\n          ')}
+          ${section.sample ? `<div class="mag-example">
+            <blockquote>${e(section.sample)}</blockquote>
+            <button data-copy="sample" type="button">Copiar comunicado</button>
+          </div>` : ''}
+          ${section.table ? renderArticleTable(section.table, i + 1) : ''}
+        </section>`).join('');
+  const references = list => list.map(item => `<a href="${e(item.url)}">${e(item.label)}</a>`).join('\n          ');
+  return `<!doctype html>
+<html lang="pt-BR">
+  ${head({ title: post.seoTitle, description: post.description, keywords: post.keywords,
+    canonical, image: post.image, imageAlt: post.imageAlt, type: 'article', structuredData, magazine: true })}
+  <body>
+${googleTagManagerBody()}
+${editorialNav('content')}
+    <main class="seo-fallback mag">
+      <div class="mag-progress" aria-hidden="true"></div>
+      <article>
+        <header class="mag-hero">
+          <img src="${e(post.image)}" alt="${e(post.imageAlt)}" width="1600" height="900" fetchpriority="high" />
+          <div class="mag-wrap">
+            <p>${e(post.category)}</p>
+            <h1>${title}</h1>
+            <div>Por Consultoria VR · <time datetime="${e(post.publishAt)}">${e(formatDate(post.publishAt))}</time> · ${post.readTime} min de leitura</div>
+          </div>
+        </header>
+        <div class="mag-wrap mag-grid">
+          <div class="mag-story">
+            <p class="mag-intro">${e(post.openingTitle)}</p>
+            ${post.intro.map(p => `<p>${e(p)}</p>`).join('')}
+            <details><summary>Neste artigo</summary><nav aria-label="Seções"><ol>${toc}</ol></nav></details>
+            ${chapters}
+            <div class="mag-links"><h3>Fontes e referências</h3>${references(post.sources)}</div>
+            <small>Exemplo ilustrativo. Imagens geradas por IA.</small>
+          </div>
+          <aside>
+            <nav aria-label="Neste artigo"><h2>Neste artigo</h2><ol>${toc}</ol></nav>
+            <div class="mag-cta">
+              <h2>${e(post.cta.title)}</h2>
+              <p>${e(post.cta.body)}</p>
+              <a href="${e(post.cta.href)}">${e(post.cta.label)} →</a>
+            </div>
+            <div class="mag-share">
+              <h3>Compartilhar</h3>
+              <a href="https://wa.me/?text=${encodeURIComponent(post.title)}%20${link}" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=${link}" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+              <button data-copy="url" type="button">Copiar link</button>
+              <span role="status"></span>
+            </div>
+          </aside>
+        </div>
+        <section class="mag-wrap mag-links"><h2>Continue a leitura</h2>${references(post.related)}<a href="/conteudo">Ver todos os artigos →</a></section>
+      </article>
+      ${siteFooter}
+    </main>
+  </body>
+</html>
+`;
+}
+
 function renderArticle(post, posts) {
   const route = routeFor(post);
   const image = imageFor(post);
   const canonical = `${siteUrl}${route}`;
   const content = articleContentFor(post);
   const citations = [...(post.sources || []).map(item => item.url), ...content.sections.flatMap(section => section.table?.rows.flatMap(row => row.filter(cell => cell.url).map(cell => cell.url)) || [])];
-  const related = posts.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const related = posts.filter((item) => item.slug !== post.slug && item.source !== 'magazine').slice(0, 3);
   const structuredData = [
     {
       '@context': 'https://schema.org',
@@ -549,6 +621,7 @@ function renderArticle(post, posts) {
       ]
     }
   ];
+  if (post.source === 'magazine') return renderMagazine(post, canonical, structuredData).replace(/[ \t]+$/gm, '');
   if (content.faq.length) {
     structuredData.push({
       '@context': 'https://schema.org',
@@ -938,20 +1011,22 @@ async function writeRoute(route, html) {
 async function removeUnpublishedRoutes(now) {
   const scheduled = await readJson(scheduledPath, []);
   const editorial = await readJson(editorialPath, []);
-  for (const post of [...scheduled, ...editorial].filter((item) => item.status !== 'published' || new Date(item.publishAt) > now)) {
+  const magazine = await readJson(magazinePath, []);
+  for (const post of [...scheduled, ...editorial, ...magazine].filter((item) => item.status !== 'published' || new Date(item.publishAt) > now)) {
     const routeDir = path.join(projectDir, 'conteudo', post.slug);
     await fs.rm(routeDir, { recursive: true, force: true });
   }
 }
 
-function renderSitemap(posts, operators) {
+function renderSitemap(posts, operators, now) {
   const siteLastmod = process.env.BUILD_DATE || [baseSiteLastmod, ...posts.map((post) => post.publishedAt || post.publishAt || baseSiteLastmod)]
     .map((value) => String(value).slice(0, 10))
+    .filter(date => date <= now.toISOString().slice(0, 10))
     .sort()
     .at(-1);
   const routes = [
     { loc: siteUrl, lastmod: '2026-12-07', changefreq: 'weekly', priority: '1.0' },
-    { loc: `${siteUrl}/conteudo`, lastmod: '2026-11-21', changefreq: 'weekly', priority: '0.8' },
+    { loc: `${siteUrl}/conteudo`, lastmod: siteLastmod, changefreq: 'weekly', priority: '0.8' },
     ...['/contato/', '/ja-tenho-cartao/', '/quiz-rede-aberta-ou-fechada/', '/politica-de-privacidade/'].map(route => ({ loc: `${siteUrl}${route}`, lastmod: '2026-10-06', changefreq: 'monthly', priority: '0.7' })),
     ...operators.map((operator) => ({
       loc: `${siteUrl}${operatorRoute(operator)}`,
@@ -996,7 +1071,10 @@ export async function buildSite() {
     .map((post) => ({ ...post, source: 'editorial' }));
   const operators = await readJson(operatorsPath, []);
   const guides = await readJson(path.join(contentDir, 'operator-guides.json'), {});
-  const posts = [...editorial, ...publishedScheduled, ...basePosts]
+  const magazine = (await readJson(magazinePath, []))
+    .filter((post) => post.status === 'published' && new Date(post.publishAt) <= now)
+    .map((post) => ({ ...post, source: 'magazine' }));
+  const posts = [...magazine, ...editorial, ...publishedScheduled, ...basePosts]
     .sort((a, b) => new Date(b.publishAt) - new Date(a.publishAt));
 
   await copyPublishedAssets(posts);
@@ -1016,9 +1094,9 @@ export async function buildSite() {
   if (comparisonMatrix) {
     await fs.writeFile(path.join(projectDir, 'assets', 'matriz-cartoes-rh.csv'), renderComparisonWorksheet(comparisonMatrix), 'utf8');
   }
-  await fs.writeFile(path.join(projectDir, 'sitemap.xml'), renderSitemap(posts, operators), 'utf8');
+  await fs.writeFile(path.join(projectDir, 'sitemap.xml'), renderSitemap(posts, operators, now), 'utf8');
   applySearch(projectDir);
-  console.log(`Build completed with ${posts.length} visible posts (${publishedScheduled.length} scheduled published, ${editorial.length} editorial) and ${operators.length} operator pages.`);
+  console.log(`Build completed with ${posts.length} visible posts (${publishedScheduled.length} scheduled published, ${editorial.length} editorial, ${magazine.length} magazine) and ${operators.length} operator pages.`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

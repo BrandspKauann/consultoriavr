@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "perda-cartao-beneficios-orientacao-rh",
+    "title": "Como orientar a equipe em caso de perda do cartão de benefícios",
+    "accent": "perda do cartão de benefícios",
+    "seoTitle": "Perda do cartão de benefícios e o papel do RH",
+    "description": "Prepare um aviso sobre bloqueio e segunda via de VA e VR. Confira os canais da operadora e o que o RH pode acompanhar sem pedir senhas.",
+    "category": "Atendimento ao colaborador",
+    "readTime": 2,
+    "openingTitle": "O cartão sumiu na véspera do feriado. A orientação do RH precisa funcionar até sem o aplicativo.",
+    "intro": [
+      "Imagine que amanhã é feriado. Uma pessoa perdeu o cartão de benefícios e não consegue entrar no aplicativo. Se a única instrução do RH for abrir o app, ela continua sem saber como bloquear o cartão. A primeira orientação precisa indicar um canal oficial que funcione também nessa situação."
+    ],
+    "sections": [
+      {
+        "heading": "Como pedir o bloqueio sem o aplicativo?",
+        "paragraphs": [
+          "Confirme com o emissor do cartão ==qual canal atende o produto contratado==, em que horários funciona e como o titular verifica se o bloqueio foi registrado. Deixe esse contato no material de boas-vindas e na área de benefícios que a equipe consegue consultar fora do expediente. O aviso abaixo pode ser adaptado pelo RH depois dessa conferência."
+        ],
+        "sample": "“Perdeu o cartão [produto]? Peça o bloqueio imediatamente pelo [canal oficial]. Sem acesso ao aplicativo, use [canal alternativo]. Verifique a confirmação e guarde o protocolo, se houver. Se encontrar uma compra que não reconhece, fale com o emissor pelo [canal de contestação].”"
+      },
+      {
+        "heading": "O RH acompanha a reposição com poucos dados",
+        "paragraphs": [
+          "Se a empresa precisar acompanhar a reposição, ==registre a data do pedido==, o protocolo disponível, o responsável e o próximo retorno. Restrinja o acesso a quem acompanha o caso. Oriente a pessoa a não enviar senha, código de segurança ou foto do cartão ao RH.",
+          "Se o emissor ainda não deu uma previsão de entrega, marque uma data para atualizar o titular mesmo assim. O compromisso do RH nesse caso é dar um retorno, sem prometer que o novo cartão chegará naquele dia."
+        ],
+        "table": {
+          "caption": "Teste a orientação do RH antes do feriado",
+          "columns": [
+            "Pergunta do colaborador",
+            "O que ele precisa encontrar"
+          ],
+          "rows": [
+            [
+              "Perdi o cartão e estou sem acesso ao aplicativo. E agora?",
+              "O canal oficial de bloqueio que funciona sem o aplicativo."
+            ],
+            [
+              "Como sei se o bloqueio foi registrado?",
+              "Onde conferir a confirmação do emissor."
+            ],
+            [
+              "Há uma compra que não reconheço. Com quem falo?",
+              "O canal de contestação do produto contratado."
+            ],
+            [
+              "Já pedi a segunda via. Quem me dá um retorno?",
+              "Quem acompanha a entrega e quando haverá nova atualização."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Quem pede a segunda via e acompanha a entrega?",
+        "paragraphs": [
+          "Confirme ==se o titular solicita a reposição== ou se a empresa precisa intervir. Verifique para qual endereço vai o cartão, como acompanhar a entrega e quais opções de uso do benefício existem nesse intervalo. Espere a confirmação do emissor antes de informar prazo, disponibilidade de saldo ou acesso digital.",
+          "Antes da renovação, simule a perda na véspera do feriado, sem usar um cartão real. Peça a alguém de outro setor que encontre o canal alternativo e diga quem acompanha a entrega. Se a orientação depender de uma resposta do RH em horário comercial, leve essa dificuldade à conversa com a operadora."
+        ]
+      }
+    ],
+    "cta": {
+      "title": "O RH precisa intermediar cada pedido de segunda via?",
+      "body": "Revise com a Consultoria VR como a operadora atende a equipe em caso de perda do cartão.",
+      "label": "Falar com a Consultoria VR",
+      "href": "/contato/"
+    },
+    "keywords": [
+      "perda do cartão de benefícios",
+      "bloqueio do cartão",
+      "segunda via",
+      "RH",
+      "vale-refeição",
+      "vale-alimentação"
+    ],
+    "sources": [
+      {
+        "label": "ANPD · Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte, seção 3.2.1, outubro de 2021",
+        "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-vf.pdf/@@download/file#page=12"
+      },
+      {
+        "label": "Ticket · Bloqueio e segunda via do cartão Multibenefícios, exemplo de procedimento atualizado em 29/10/2026",
+        "url": "https://www.ticket.com.br/faq/cartoes-ticket-colaborador/como-bloquear-ou-desbloquear-meu-ticket-multibeneficios-pedir-segunda-via-e-consultar-o-status-em-caso-de-perda-roubo-ou-bloqueio/"
+      }
+    ],
+    "related": [
+      {
+        "url": "/conteudo/sla-operadora-beneficios-como-avaliar-suporte/",
+        "label": "O que negociar com a operadora sobre prazos de atendimento"
+      },
+      {
+        "url": "/conteudo/experiencia-colaborador-beneficios-reduzir-chamados-reclamacoes/",
+        "label": "Muitas reclamações sobre o cartão? Como achar a causa"
+      }
+    ],
+    "status": "published",
+    "publishAt": "2026-12-23T18:14:43.000Z",
+    "image": "/assets/blog/editorial/perda-cartao-beneficios-orientacao-rh.webp",
+    "imageAlt": "Profissional consulta o celular ao conferir a carteira aberta em uma cafeteria.",
+    "inset": "/assets/blog/editorial/novo-pat-aceitacao-cartao-proposta-novembro-2026.webp",
+    "insetAlt": "Dois profissionais conferem o cartão e o celular em uma mesa."
+  }
+]
