@@ -1356,7 +1356,7 @@
     "publishedAt": "2026-12-17T19:38:29.357Z"
   },
   {
-    "status": "scheduled",
+    "status": "published",
     "publishAt": "2026-12-24T15:00:00.000Z",
     "title": "Pesquisa de benefícios com colaboradores: perguntas que geram decisões úteis",
     "shortTitle": "Pesquisa com colaboradores",
@@ -1427,7 +1427,8 @@
         "question": "Satisfação baixa indica necessidade de troca?",
         "answer": "Não automaticamente. É preciso entender se a causa está na rede, política, comunicação, suporte ou no fornecedor."
       }
-    ]
+    ],
+    "publishedAt": "2026-12-24T20:31:31.750Z"
   },
   {
     "status": "scheduled",

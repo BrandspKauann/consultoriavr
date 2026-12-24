@@ -1,6 +1,81 @@
 [
   {
     "status": "published",
+    "publishAt": "2026-12-24T15:00:00.000Z",
+    "title": "Pesquisa de benefícios com colaboradores: perguntas que geram decisões úteis",
+    "shortTitle": "Pesquisa com colaboradores",
+    "slug": "pesquisa-beneficios-colaboradores-perguntas-decisoes",
+    "category": "Experiência do colaborador",
+    "description": "Monte uma pesquisa de benefícios com perguntas sobre acesso, rede, comunicação e suporte que ajudem o RH a tomar decisões.",
+    "keywords": [
+      "pesquisa de benefícios",
+      "experiência do colaborador",
+      "rede de aceitação",
+      "comunicação de benefícios",
+      "RH"
+    ],
+    "hashtags": [
+      "#ExperienciaDoColaborador",
+      "#PesquisaDeBeneficios",
+      "#RH",
+      "#BeneficiosCorporativos",
+      "#ConsultoriaVR"
+    ],
+    "readTime": 7,
+    "image": "scheduled-07.png",
+    "imageAlt": "Colaboradores respondendo pesquisa sobre benefícios corporativos",
+    "imagePrompt": "Imagem editorial sobre pesquisa com colaboradores, sem texto, sem marcas reais e com paleta Hirayama.",
+    "intro": [
+      "Perguntar apenas se o colaborador está satisfeito produz uma resposta ampla e difícil de transformar em ação. Uma pesquisa útil separa acesso, entendimento, rede e suporte.",
+      "O objetivo não é eleger uma marca por popularidade, mas identificar barreiras e prioridades da política de benefícios."
+    ],
+    "sections": [
+      {
+        "heading": "Por que este tema importa",
+        "paragraphs": [
+          "Perguntas fechadas ajudam a comparar períodos, enquanto campos abertos revelam situações não previstas. O questionário deve ser curto o suficiente para estimular participação.",
+          "Segmentações por unidade ou perfil podem ser úteis quando apresentadas de forma agregada e com cuidado para não identificar respondentes."
+        ]
+      },
+      {
+        "heading": "Riscos que merecem atenção",
+        "paragraphs": [
+          "Uma pesquisa longa tende a reduzir respostas e concentrar participação em quem teve experiências extremas. Isso pode distorcer a leitura.",
+          "Outro risco é perguntar sem comunicar o que será feito com os resultados. A falta de retorno reduz confiança em consultas futuras."
+        ]
+      },
+      {
+        "heading": "Checklist para o RH",
+        "bullets": [
+          "Perguntar se o benefício e suas regras são compreendidos.",
+          "Avaliar facilidade de uso do aplicativo e cartão.",
+          "Medir acesso nos locais relevantes para o público.",
+          "Identificar temas de suporte e comunicação.",
+          "Divulgar síntese dos resultados e próximos passos."
+        ]
+      },
+      {
+        "heading": "Como conduzir a decisão",
+        "paragraphs": [
+          "Os resultados devem ser cruzados com dados operacionais. Uma percepção de rede fraca, por exemplo, pode orientar testes por CEP e não apenas uma troca imediata.",
+          "A pesquisa acrescenta a voz do colaborador à análise, sem substituir critérios financeiros, contratuais e de governança."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A pesquisa deve ser anônima?",
+        "answer": "O anonimato pode aumentar confiança, desde que a empresa explique finalidade, tratamento e limites de segmentação."
+      },
+      {
+        "question": "Satisfação baixa indica necessidade de troca?",
+        "answer": "Não automaticamente. É preciso entender se a causa está na rede, política, comunicação, suporte ou no fornecedor."
+      }
+    ],
+    "publishedAt": "2026-12-24T20:31:31.750Z"
+  },
+  {
+    "status": "published",
     "publishAt": "2026-12-17T15:00:00.000Z",
     "title": "Estorno e saldo residual em benefícios: regras que o RH deve documentar",
     "shortTitle": "Estorno e saldo residual",
