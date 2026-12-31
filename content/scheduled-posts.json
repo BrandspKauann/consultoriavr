@@ -1431,7 +1431,7 @@
     "publishedAt": "2026-12-24T20:31:31.750Z"
   },
   {
-    "status": "scheduled",
+    "status": "published",
     "publishAt": "2026-12-31T15:00:00.000Z",
     "title": "Comunicação de benefícios para gestores: como reduzir exceções e respostas contraditórias",
     "shortTitle": "Comunicação para gestores",
@@ -1502,7 +1502,8 @@
         "question": "Como evitar respostas diferentes entre áreas?",
         "answer": "Mantenha uma fonte oficial de regras, FAQ atualizado e canais claros para dúvidas e exceções."
       }
-    ]
+    ],
+    "publishedAt": "2026-12-31T21:17:09.349Z"
   },
   {
     "status": "scheduled",

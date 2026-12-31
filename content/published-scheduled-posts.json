@@ -1,6 +1,81 @@
 [
   {
     "status": "published",
+    "publishAt": "2026-12-31T15:00:00.000Z",
+    "title": "Comunicação de benefícios para gestores: como reduzir exceções e respostas contraditórias",
+    "shortTitle": "Comunicação para gestores",
+    "slug": "comunicacao-beneficios-gestores-reduzir-excecoes",
+    "category": "Comunicação interna",
+    "description": "Estruture a comunicação de benefícios para gestores com regras, encaminhamentos e respostas consistentes para o time.",
+    "keywords": [
+      "comunicação de benefícios",
+      "gestores de pessoas",
+      "política de benefícios",
+      "comunicação interna RH",
+      "benefícios corporativos"
+    ],
+    "hashtags": [
+      "#ComunicacaoInterna",
+      "#GestoresDePessoas",
+      "#PoliticaDeBeneficios",
+      "#RH",
+      "#ConsultoriaVR"
+    ],
+    "readTime": 7,
+    "image": "scheduled-08.png",
+    "imageAlt": "Gestores recebendo orientação sobre política de benefícios",
+    "imagePrompt": "Imagem editorial sobre comunicação para gestores, sem texto, sem marcas reais e com paleta Hirayama.",
+    "intro": [
+      "Gestores são procurados quando o colaborador tem dúvidas, mesmo que não sejam responsáveis pela operação do benefício. Sem orientação, respostas diferentes criam expectativas e exceções.",
+      "Uma comunicação específica para liderança ajuda a preservar a política e encaminhar cada tema ao canal correto."
+    ],
+    "sections": [
+      {
+        "heading": "Por que este tema importa",
+        "paragraphs": [
+          "O gestor precisa conhecer elegibilidade, calendário, principais limites e canais de suporte. Não precisa dominar detalhes operacionais que pertencem ao RH ou fornecedor.",
+          "Materiais curtos, perguntas frequentes e uma régua para momentos de mudança costumam ser mais úteis do que manuais extensos."
+        ]
+      },
+      {
+        "heading": "Riscos que merecem atenção",
+        "paragraphs": [
+          "Quando a liderança promete uma exceção antes de consultar a política, o RH fica responsável por negar ou operacionalizar algo não previsto.",
+          "Também há risco de compartilhar informações pessoais em canais inadequados. O encaminhamento deve respeitar confidencialidade e necessidade de acesso."
+        ]
+      },
+      {
+        "heading": "Checklist para o RH",
+        "bullets": [
+          "Explicar o que o gestor pode responder diretamente.",
+          "Definir temas que devem ser encaminhados ao RH.",
+          "Disponibilizar FAQ com linguagem simples.",
+          "Orientar como tratar exceções e informações pessoais.",
+          "Atualizar gestores antes de comunicar mudanças ao time."
+        ]
+      },
+      {
+        "heading": "Como conduzir a decisão",
+        "paragraphs": [
+          "A comunicação deve fazer parte da avaliação de implantação e renovação. Fornecedores podem oferecer materiais, mas a empresa precisa adaptá-los à sua política.",
+          "O resultado esperado é consistência de orientação, não a transferência da responsabilidade operacional para o gestor."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Gestores devem acessar o portal de benefícios?",
+        "answer": "Somente quando houver necessidade operacional e permissão definida. Muitos temas podem ser resolvidos com orientação e encaminhamento."
+      },
+      {
+        "question": "Como evitar respostas diferentes entre áreas?",
+        "answer": "Mantenha uma fonte oficial de regras, FAQ atualizado e canais claros para dúvidas e exceções."
+      }
+    ],
+    "publishedAt": "2026-12-31T21:17:09.349Z"
+  },
+  {
+    "status": "published",
     "publishAt": "2026-12-24T15:00:00.000Z",
     "title": "Pesquisa de benefícios com colaboradores: perguntas que geram decisões úteis",
     "shortTitle": "Pesquisa com colaboradores",
